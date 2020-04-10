@@ -20,5 +20,10 @@ See Advanced Vehicle Options Mod Option settings s for more details on compatibi
 
 ***
 
+### History
+
+***
+
 ### Directory
 [Page 1 - Advanced Vehicle Options - Cities Skylines Mod Option Panel settings](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/Mod-Panel-Options)
+[Page 2 - Advanced Vehicle Options - General Settings](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/02-General-Overview)
