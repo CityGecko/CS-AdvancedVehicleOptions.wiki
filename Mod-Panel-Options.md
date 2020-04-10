@@ -1,4 +1,4 @@
-## Cities Skylines Mod Option Panel settings
+### Cities Skylines Mod Option Panel settings
 
 This is the Mod Option Panel. It can be accessed from the Game main menu, click to Content Manager and then choosing "Mods" in the left section. Pick Advanced Vehicle Options to display the options.
 
