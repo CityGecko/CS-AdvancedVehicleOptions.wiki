@@ -49,7 +49,9 @@ If a vehicle is not categorized properly, please use this [Issue Logger](https:/
 ### Vehicles Search
 Advanced Vehicle Options allows to search for vehicles by name. Simply locate the search box and start typing.
 ![Search Box](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Wiki/avo_option_search.png)
+
 In the below example the user is searching for the text "ford". The result is directly shown in the Available Vehicles list. The result sorting logic is always alphabetical and category.
+
 ![Search Box Usage](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Wiki/avo_search_overview.png)
 
 ### Vehicle Preview
@@ -68,42 +70,52 @@ Advanced Vehicle Options can help to find spawned vehicles of the selected type.
 This section explains the settings for the vehicles. Most of them are self-explanatory, some needs additional information to understand, what Advanced Vehicle Options does.
 
 Maximum Speed: Setting defines the maximum speed a vehicle can go. Positive values only.
+
 ![Max Speed](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Wiki/avo_options_max_speed.png)
 
 Accelaration / Brakes / Turning: Settings define, how fast a vehicle will accelarate, how quick the vehicle will stop and the how fast the vehicle will turn around. Positive values only.
+
 ![Accelaration-Brake-Turning](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Wiki/avo_options_accellaration_brake_turning.png)
 
 Springs / Dampers: Settings defines, how "jumpy" a vehicle will behave in curves. Use slight decimal changes only, high values will make the vehicle go crazy. Positive values only.
+
 ![Springs-Dampers](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Wiki/avo_options_springs_dampers.png)
 
-Lean / Nod: Settings defines, how much a vehicle will tilt when turning or in curves. Use slight decimal changes only, high values will make the vehicle go crazy. Positive values only.
+Lean / Nod Multiplier: Settings defines, how much a vehicle will tilt when turning or in curves. Use slight decimal changes only, high values will make the vehicle go crazy. Positive values only.
+
 ![Lean-Nod](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Wiki/avo_options_lean_nod.png)
 
 Color Variations: Choose up to four colors, in which the selected vehicle can spawn. Disable the checkbox, if vehicle shall use the asset standards. If you want only one color, set all colors to the same value. Use hex values in the textfields to define unique colors. Here is a link to [HTML Color Codes](https://htmlcolorcodes.com/).
+
 ![Colors](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Wiki/avo_option_color.png)
 
 An alternative to the direct hex value entry is to use the color picker. Simply click to the color box in front to open the color picker.
+
 ![Color-Picker](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Wiki/avo_option_color_picker.png)
 
 Compatibility Info: If the mod [Vehicle Color Expander](https://steamcommunity.com/sharedfiles/filedetails/?id=1818462177) is used, Advanced Vehicle Options will disable the color selection functionality and gives the color selection priority to Vehicle Color Expander.
+
 ![Color-VCX](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Wiki/avo_option_vcx.png)
 
 Allow this vehicle to spawn: This setting controls, if a certain vehicle type shall be spawned by Cities:Skylines. If disabled, the selected vehicle will no longer spawn in the game.
+
 ![Spawn Control](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Wiki/avo_option_spawn.png)
 
 Compatibility Info
 Cities Skylines has taken over the spawn capability for selected public transport vehicles. This includes at the time of game version 1.13.0-f8 (Sunset Harbor) the following vehicles: Bus, Trolley Bus, Tram, Monorail and Blimps. Advanced Vehicle Options will disable the spawn control for these vehicles, giving the priority to Cities:Skylines.
 
-If the mods [Improved Public Transport (by BloodyPenguin)](https://steamcommunity.com/sharedfiles/filedetails/?id=928128676) or [Transport Lines Manager (by Klyte)](https://steamcommunity.com/sharedfiles/filedetails/?id=1312767991) are subscribed and activated in the Content Manager, Advanced Vehicle Options will disable the spawn control for these vehicles, capacity and maximum speed settings, giving the priority to Improved Public Transport or Transport Lines Manager.
+If the mods [Improved Public Transport (by BloodyPenguin)](https://steamcommunity.com/sharedfiles/filedetails/?id=928128676) or [Transport Lines Manager (by Klyte)](https://steamcommunity.com/sharedfiles/filedetails/?id=1312767991) are subscribed and activated in the Content Manager, Advanced Vehicle Options will disable the spawn control for these vehicles, capacity and maximum speed settings, giving the priority to Improved Public Transport (IPT) or Transport Lines Manager (TLM).
 
 Advanced Vehicle Manager will display the deactivation of these settings as per below screenshot.
+
 ![Combatibility](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Wiki/avo_general_overview_compatibility.png)
+
+Capacity: Defines the passenger or cargo capacity for the selected vehicle. If the Game Balancing option is activated, the capacity shown can be for Fire Engines the firefighting rate, for Police vehicles the crime rate and for Maintenance vehicles the maintenance rate. 
 
 ![Capacity](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Wiki/avo_option_capacity.png)
 
+Restore default: This button will restore all settings to the standard asset settings.
 ![Restore](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Wiki/avo_option_restore.png)
-
-![Combatibility](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Wiki/avo_general_overview_compatibility.png)
 
 ### Vehicle Configuration
 The buttons _Export_ and _Import_ allow to Save (exporting into a XML file) and Restore (importing from a XML file) the configuration. The configuration file is named _AdvancedVehicleOptionsUID.xml_ and can be found in the directory [SteamFolder]\SteamApps\common\Cities_Skylines\. 
