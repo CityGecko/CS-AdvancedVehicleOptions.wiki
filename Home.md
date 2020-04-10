@@ -22,16 +22,16 @@ See Advanced Vehicle Options Mod Option settings s for more details on compatibi
 
 ### History
 **CS-AdvancedVehicleOptions 1.9.1**
+
 This version is 1.9.1, tested in a limited environment only. Adds compatibility patches to the game (vehicle spawning), ITP/TLM (vehicle spawning, vehicle parameters), Vehicle Color Expander (coloring parameters).
 
 New Options are visible in the Mod Option panel of Cities Skylines.
 - Game Balancing : Hide capacity value for vehicles without passenger/cargo capacity; can be turned off, default setting: ON
-- Compatibility : Hide Spawn option for game controlled vehicles (eg bus); cannot be turned off, default setting: ON
 - Compatibility : If Color Vehicle Expander is present and active, disable Coloring; cannot be turned off, default setting: ON
 - Compatibility : If TLM is present and active, disable some vehicle parameters; cannot be turned off, default setting: ON
 - Compatibility : If IPT is present and active, disable some vehicle parameters; cannot be turned off, default setting: ON
 
-Compatibility logic - if vehicle spawning is controlled by game, the vehicle will always be turned on (even if it was disabled before)
+Add compatibility for game controlled vehicle spawning (Hide Spawn option for game controlled vehicles (eg bus); if vehicle spawning is controlled by game, the vehicle will always be turned on (even if it was disabled before)
 
 New Category for Intercity Bus
 
