@@ -56,4 +56,4 @@ if this mod is installed, it will take over the the capacity, the maximum speed 
 
 ***
 
-### [Go back to the Introduction page](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/Advanced-Vehicle-Options-Introduction)
+### [Go back to the Introduction page](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki)
