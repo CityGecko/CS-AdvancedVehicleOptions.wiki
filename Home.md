@@ -18,6 +18,8 @@ Limitations to certain paramaters will apply, if there are mods installed, which
 
 See Advanced Vehicle Options Mod Option settings for more details on compatibility.
 
+**Savegame compatibility information**<br />
+This mod can be safely removed without impact on the savegame. The AVO vehicle data is kept inside the save file but will not cause any harm, if Advanced Vehicle Options is not active.
 ***
 
 ### History
