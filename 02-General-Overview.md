@@ -20,11 +20,12 @@ The following categories are currently maintained in Advanced Vehicle Options:
 * All Vehicles
 * Citizen - Cars, Citizen - Bicycle
 * Industry - Forestry, Industry - Farming, Industry - Ore, Industry - Oil, Industry - Fishing, Industry - Delivery, Industry - Factories
-* Police, Prison 
+* Police, Prison
 * Fire Safety, Disaster Response
 * Healthcare, Deathcare
 * Garbage, Waste Transfer
-* Maintenance, Postal Service
+* Maintenance
+* Postal Service
 * Bus, Intercity Bus, Taxi, Metro, Tram, Monorail, Cable Car, Trolley Bus
 * Train - Cargo, Train - Passenger
 * Ship - Cargo, Ship - Cruise, Ship - Ferry
