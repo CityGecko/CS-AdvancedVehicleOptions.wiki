@@ -61,4 +61,4 @@ If a vehicle is not categorized properly, please use this [Issue Logger](https:/
 
 ***
 
-### [Go back to the Introduction page](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki)
+### [Go back to the Home page](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki)
