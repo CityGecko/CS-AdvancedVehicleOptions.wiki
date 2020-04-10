@@ -12,11 +12,14 @@ This sections controls settings, which do not have an impact to the gameplay. Th
 
 ![General Settings](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Wiki/avo_options_general_settings.png)
 
-* Disable debug messages logging: if selected, the mod mill not log any of its activity to the output_log.txt. This file is the Cities Skylines game log located under <steampath>\steamapps\common\Cities_Skylines\Cities_Data and can help to detect potential conflicts / problems. If everything is working fine, activate this setting. Default setting is "deactivated".
+* **Disable debug messages logging**<br />
+If selected, the mod mill not log any of its activity to the output_log.txt. This file is the Cities Skylines game log located under <steampath>\steamapps\common\Cities_Skylines\Cities_Data and can help to detect potential conflicts / problems. If everything is working fine, activate this setting. Default setting is "deactivated".
 
-* Hide the User interface: if selected, the mod will hide the toolbar menu button and release space to other mods, which may need the space in the toolbar. If you do not want to change any vehicle properties anymore, active this setting. Default setting is "deactivated".
+* **Hide the User interface**<br />
+If selected, the mod will hide the toolbar menu button and release space to other mods, which may need the space in the toolbar. If you do not want to change any vehicle properties anymore, active this setting. Default setting is "deactivated".
 
-* Disable warning for no available services at map loading: If selected, the mod will no longer raise a warning, if the user have a category, where no vehicle is active. For example, if you deactive vehicle spawning for all police cars, the game will no longer spawn any police car. This will have a heavy impact on your city, therefore the game will warn the user, that no service vehicle will be active for this category. Default setting is "deactivated".
+* **Disable warning for no available services at map loading**<br />
+If selected, the mod will no longer raise a warning, if the user have a category, where no vehicle is active. For example, if you deactive vehicle spawning for all police cars, the game will no longer spawn any police car. This will have a heavy impact on your city, therefore the game will warn the user, that no service vehicle will be active for this category. Default setting is "deactivated".
 
 ***
 
@@ -28,9 +31,9 @@ Enable capacity values for non-cargo and non-passenger vehicles: Certain vehicle
 
 - Fire Engines have a Firefighting Rate capacity; with a higher rate, fires will be extinguished faster (and vice versa)
 - Police Cars have a Crime Rate capacity; with a higher rate, the crime in the neighborhood will be decreased (and vice versa)
-- Maintenance Vehicles have a Maintainence Rate capacity; with a higher rate, the maintainence is more efficent
+- Maintenance Vehicles have a Maintainence Rate capacity; with a higher rate, the maintainence is more efficent (and vice versa)
 
-All settings have an impact on the game balance, it is not recommended to edit / change these values. Default setting is "deactivated".
+All changes in the settings have an impact on the game balance, thus it is not recommended to change these values. Default setting is "deactivated".
 
 ***
 
@@ -42,17 +45,19 @@ Each setting will inform you, if a certain mod is installed and activated in the
 
 ![Compatibility Options](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Wiki/avo_options_compatbility.png)
 
-* [_Vehicle Color Expander_](https://steamcommunity.com/sharedfiles/filedetails/?id=1818462177)<br />
-if this mod is installed, it will take over the vehicle color settings from Advanced Vehicle Options. Colors for vehicles can not longer be defined by AVO. Setting is permanent and cannot be disabled by the user. Deactivate or uninstall _Vehicle Color Expander_ in the Content Manager to regain control. 
+* [**Vehicle Color Expander**](https://steamcommunity.com/sharedfiles/filedetails/?id=1818462177)<br />
+If this mod is installed, it will take over the vehicle color settings from Advanced Vehicle Options. Colors for vehicles can not longer be defined by AVO. Setting is permanent and cannot be disabled by the user. Deactivate or uninstall _Vehicle Color Expander_ in the Content Manager to regain control. 
 
-* [_Transport Lines Manager_](https://steamcommunity.com/sharedfiles/filedetails/?id=1312767991)<br /> 
-if this mod is installed, it will take over the the capacity and the spawn control settings from Advanced Vehicle Options. These vehicle settings can not longer be defined by AVO. Setting is permanent and cannot be disabled by the user. Deactivate or uninstall the _Transport Lines Manager_ in the Content Manager to regain control. 
+* [**Transport Lines Manager**](https://steamcommunity.com/sharedfiles/filedetails/?id=1312767991)<br /> 
+If this mod is installed, it will take over the the capacity and the spawn control settings from Advanced Vehicle Options. These vehicle settings can not longer be defined by AVO. Setting is permanent and cannot be disabled by the user. Deactivate or uninstall the _Transport Lines Manager_ in the Content Manager to regain control. 
 
-* [_Improved Public Transport_](https://steamcommunity.com/sharedfiles/filedetails/?id=928128676)<br />
-if this mod is installed, it will take over the the capacity, the maximum speed and the spawn control settings from Advanced Vehicle Options. These vehicle settings can not longer be defined by AVO. Deactivate or uninstall _Improved Public Transport_ in the Content Manager to regain control. 
+* [**Improved Public Transport**](https://steamcommunity.com/sharedfiles/filedetails/?id=928128676)<br />
+If this mod is installed, it will take over the the capacity, the maximum speed and the spawn control settings from Advanced Vehicle Options. These vehicle settings can not longer be defined by AVO. Deactivate or uninstall _Improved Public Transport_ in the Content Manager to regain control. 
 
-* Vehicle Trailer compatibility references last updated<br />Vehicle asset creators have issues with creating trailers for articulated bus types. Cities Skylines does not yet support an additonal trailer attached to a bus. Therefore the asset creators have a workaround and a trailer for industry vehicles is attached. Doing this, the trailer will show up in a wrong category. Advanced Vehicle Options carries a reference list, which is used to re-categorize this wrong trailer type and list it properly under the correct category. This re-categorization is currently done for specified bus and trolley bus as well as some industrial trailers, which accidently have been tagged wrong by the author.<br /><br />The additional box will show the date and the version of Advanced Vehicle Option, when this reference list was revised.<br /><br />
-**Reporting wrong vehicles and trailers**<br /> If a vehicle is not categorized properly, please use this [Issue Logger](https://github.com/CityGecko/CS-AdvancedVehicleOptions/issues/19) to report them.
+* **Vehicle Trailer compatibility references last updated**<br />
+Vehicle asset creators have issues with creating trailers for articulated bus types. Cities Skylines does not yet support an additonal trailer attached to a bus. Therefore the asset creators have a workaround and a trailer for industry vehicles is attached. Doing this, the trailer will show up in a wrong category. Advanced Vehicle Options carries a reference list, which is used to re-categorize this wrong trailer type and list it properly under the correct category. This re-categorization is currently done for specified bus and trolley bus as well as some industrial trailers, which accidently have been tagged wrong by the author.<br /><br />The additional box will show the date and the version of Advanced Vehicle Option, when this reference list was revised.<br /><br />
+**Reporting wrong vehicles and trailers**<br />
+If a vehicle is not categorized properly, please use this [Issue Logger](https://github.com/CityGecko/CS-AdvancedVehicleOptions/issues/19) to report them.
 
 ***
 
