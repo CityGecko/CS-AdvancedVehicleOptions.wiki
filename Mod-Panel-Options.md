@@ -59,6 +59,18 @@ Vehicle asset creators have issues with creating trailers for articulated bus ty
 **Reporting wrong vehicles and trailers**<br />
 If a vehicle is not categorized properly, please use this [Issue Logger](https://github.com/CityGecko/CS-AdvancedVehicleOptions/issues/19) to report them.
 
+### **Section "Compatibility"**
+
+This sections helps the user to understand the mod functionality and helps to find the log directory.
+
+![Support](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Wiki/avo_options_support.png)
+
+* **Open the Advanced Vehicle Options Wiki**<br />
+A click to this button will open the web browser and directs the user to the Wiki documentation covering the Advanced Vehicle Options mod functionality.
+
+* **Open Cities:Skylines log folder (output_log.txt)**<br />
+A click to this button will open the Windows Explorer and opens the directory, where the "output_log.txt". is located. Open the "output_log.txt" to review log messages, which could include error messages from the game and every installed asset.
+
 ***
 
 ### [Go back to the Home page](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki)
