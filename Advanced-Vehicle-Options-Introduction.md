@@ -14,5 +14,7 @@ Limitations to certain paramaters will apply, if there are mods installed, which
 
 See Advanced Vehicle Options Mod Option settings s for more details on compatibility.
 
+***
+
 ### Directory
 [Page 1 - Advanced Vehicle Options - Cities Skylines Mod Option Panel settings](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/Mod-Panel-Options)
