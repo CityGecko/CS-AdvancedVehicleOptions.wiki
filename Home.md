@@ -53,8 +53,9 @@ Compatibility towards More Vehicles, no more cargo train issues
 ***
 
 ### Directory
-[Page 1 - Advanced Vehicle Options - Cities Skylines Mod Option Panel settings](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/Mod-Panel-Options)<br />
-[Page 2 - Advanced Vehicle Options - General Settings](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/02-General-Overview)
+[FAQ - Read before Asking](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/00-FAQ)<br />
+[Chapter 1 - Advanced Vehicle Options - Cities Skylines Mod Option Panel settings](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/Mod-Panel-Options)<br />
+[Chapter 2 - Advanced Vehicle Options - General Settings](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/02-General-Overview)
 
 ***
 _Advanced Vehicle Options_ is available for subscription on [Steam Workshop for Cities:Skylines ](https://steamcommunity.com/sharedfiles/filedetails/?id=1548831935).
