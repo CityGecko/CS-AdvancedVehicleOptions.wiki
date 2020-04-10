@@ -55,11 +55,14 @@ In the below example the user is searching for the text "ford". The result is di
 ### Vehicle Preview
 Advanced Vehicle Options will show a preview of the selected vehicle.
 
-The preview model can be rotated by click&hold into the preview picture and moving the mouse into any direction. The preview model can be also be resized by click&hold and using the mouse wheel.
+The preview model can be rotated by click&hold into the preview picture and moving the mouse to left or right. The preview model can be also be resized by positioning over the preview and using the mouse wheel.
 
 ![Preview](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Wiki/avo_options_preview.png)
 
 ### Vehicle Locator
+Advanced Vehicle Options can help to find spawned vehicles of the selected type. Click the blue position flag in the preview and Cities:Skylines will cycle through the existing vehicles of the selected type on the map. Each vehicle is displayed on the world map with a blue position flag.
+
+![Locate Vehicles](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Wiki/avo_options_locator.png)
 
 ### Vehicle Settings
 
