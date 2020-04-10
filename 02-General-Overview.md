@@ -66,6 +66,26 @@ Advanced Vehicle Options can help to find spawned vehicles of the selected type.
 
 ### Vehicle Settings
 
+![Max Speed](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Wiki/avo_options_max_speed.png)
+
+![Accelaration-Brake-Turning](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Wiki/avo_options_accellaration_brake_turning.png)
+
+![Springs-Dampers](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Wiki/avo_options_springs_dampers.png)
+
+![Lean-Nod](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Wiki/avo_options_lean_nod.png)
+
+![Colors](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Wiki/avo_option_color.png)
+
+![Color-Picker](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Wiki/avo_option_color_picker.png)
+
+![Color-VCX](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Wiki/avo_option_vcx.png)
+
+![Spawn Control](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Wiki/avo_option_spawn.png)
+
+![Capacity](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Wiki/avo_option_capacity.png)
+
+![Restore](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Wiki/avo_option_restore.png)
+
 ### Vehicle Configuration
 The buttons _Export_ and _Import_ allow to Save (exporting into a XML file) and Restore (importing from a XML file) the configuration. The configuration file is named _AdvancedVehicleOptionsUID.xml_ and can be found in the directory [SteamFolder]\SteamApps\common\Cities_Skylines\. 
 
