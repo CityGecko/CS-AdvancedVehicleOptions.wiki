@@ -21,7 +21,7 @@ See Advanced Vehicle Options Mod Option settings s for more details on compatibi
 ***
 
 ### History
-**CS-AdvancedVehicleOptions 1.9.1**
+**CS-AdvancedVehicleOptions 1.9.1&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(Apr 11, 2020)**
 
 Adds compatibility patches to the game (vehicle spawning), ITP/TLM (vehicle spawning, vehicle parameters), Vehicle Color Expander (coloring parameters).
 
@@ -40,16 +40,16 @@ Support for categorizing properly Bus trailers. SteamID config file 09-Apr-2020 
 Hiding GUI works again
 
 Added Mod Option Panel links to Wiki and Log directory
+<br /><br />
 
-**CS-AdvancedVehicleOptions 1.9.0**
+**CS-AdvancedVehicleOptions 1.9.0&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(Mar 29, 2020)**
 
-This version is 1.9.0, tested in a limited environment only. Last changes include a new logo (yeah) und the change of the namespace for the mod. This should stop annyoing messages when user are still subscribed to the original one. 
+Added new vehicle categories for new DLC Sunset Harbor
 
-- Added new vehicle categories for new DLC Sunset Harbor
-- Compatibility towards More Vehicles, no more cargo train issues
+Compatibility towards More Vehicles, no more cargo train issues
 
 ***
 
 ### Directory
-[Page 1 - Advanced Vehicle Options - Cities Skylines Mod Option Panel settings](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/Mod-Panel-Options)
+[Page 1 - Advanced Vehicle Options - Cities Skylines Mod Option Panel settings](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/Mod-Panel-Options)<br />
 [Page 2 - Advanced Vehicle Options - General Settings](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/02-General-Overview)
