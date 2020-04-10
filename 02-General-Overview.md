@@ -8,6 +8,8 @@ This is the General Gameplay Panel. Each section of the panel will be explained 
 
 ![General Mod Overview](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Wiki/avo_general_overview_avo.png)
 
+***
+
 ### Vehicle Categories
 All vehicles in Cities:Skylines are categorized by the game itself. Advanced Vehicle Options will read the category and sort the vehicles, the user can select one of the categories to narrow down the results in the **Available Vehicles** list.
 
@@ -33,13 +35,31 @@ The following categories are currently maintained in Advanced Vehicle Options:
 * Tourism & Tours
 * Launch Site, Natural
 
+If a vehicle is not categorized properly, please use this [Issue Logger](https://github.com/CityGecko/CS-AdvancedVehicleOptions/issues/19) to report them.
+
 ### Available Vehicles
+The Available Vehicle list will show all vehicles sorted into the selected category.
+
+This list is populated with the following logic: First, all stock vehicle assets are listed in alphabetical order. Second, all subscribed workshop vehicle assest are listed in alphabetical order. All workshop assest will show the Steam logo. If a user clicks to the Steam logo, Advanced Vehicle Options will open the selected assets Steam Workshop page.
+
+![Available Vehicle List](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Wiki/avo_vehicle_list.png)
+
+If a vehicle is not categorized properly, please use this [Issue Logger](https://github.com/CityGecko/CS-AdvancedVehicleOptions/issues/19) to report them.
 
 ### Vehicles Search
-
-### Vehicle Locator
+Advanced Vehicle Options allows to search for vehicles by name. Simply locate the search box and start typing.
+![Search Box](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Wiki/avo_option_search.png)
+In the below example the user is searching for the text "ford". The result is directly shown in the Available Vehicles list. The result sorting logic is always alphabetical and category.
+![Search Box Usage](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Wiki/avo_search_overview.png)
 
 ### Vehicle Preview
+Advanced Vehicle Options will show a preview of the selected vehicle.
+
+The preview model can be rotated by click&hold into the preview picture and moving the mouse into any direction. The preview model can be also be resized by click&hold and using the mouse wheel.
+
+![Preview](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Wiki/avo_options_preview.png)
+
+### Vehicle Locator
 
 ### Vehicle Settings
 
