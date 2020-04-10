@@ -8,7 +8,7 @@ This is the General Gameplay Panel. Each section of the panel will be explained 
 
 ![General Mod Overview](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Wiki/avo_general_overview_avo.png)
 
-Jump to: [Vehicle Categories](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/02-General-Overview#vehicle-categories) - [Available Vehicles List](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/02-General-Overview#available-vehicles) - [Vehicle Search](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/02-General-Overview#vehicles-search) - [Vehicle Preview](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/02-General-Overview#vehicle-preview) - [Vehicle Locator](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/02-General-Overview#vehicle-locator) - [Vehicle Settings](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/02-General-Overview#vehicle-settings) - [Configuration](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/02-General-Overview#vehicle-configuration) - [Clear Vehicle Control](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/02-General-Overview#clear-vehicles-control)
+[Vehicle Categories](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/02-General-Overview#vehicle-categories) - [Available Vehicles List](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/02-General-Overview#available-vehicles) - [Vehicle Search](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/02-General-Overview#vehicles-search) - [Vehicle Preview](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/02-General-Overview#vehicle-preview) - [Vehicle Locator](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/02-General-Overview#vehicle-locator) - [Vehicle Settings](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/02-General-Overview#vehicle-settings) - [Configuration](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/02-General-Overview#vehicle-configuration) - [Clear Vehicle Control](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/02-General-Overview#clear-vehicles-control)
 
 ***
 
@@ -117,9 +117,9 @@ _If the mod [Vehicle Color Expander](https://steamcommunity.com/sharedfiles/file
 _**Compatibility Info: Vehicle Spawning**<br />_
 _Cities Skylines has taken over the spawn capability for selected public transport vehicles. This includes at the time of game version 1.13.0-f8 (Sunset Harbor) the following vehicles: Bus, Trolley Bus, Tram, Monorail and Blimps. Advanced Vehicle Options will disable the spawn control for these vehicles, giving the priority to Cities:Skylines._
 
-_If the mods [Improved Public Transport (by BloodyPenguin)](https://steamcommunity.com/sharedfiles/filedetails/?id=928128676) or [Transport Lines Manager (by Klyte)](https://steamcommunity.com/sharedfiles/filedetails/?id=1312767991) are subscribed and activated in the Content Manager, Advanced Vehicle Options will disable the spawn control for these vehicles, capacity and maximum speed settings, giving the priority to Improved Public Transport (IPT) or Transport Lines Manager (TLM).
+_If the mods [Improved Public Transport (by BloodyPenguin)](https://steamcommunity.com/sharedfiles/filedetails/?id=928128676) or [Transport Lines Manager (by Klyte)](https://steamcommunity.com/sharedfiles/filedetails/?id=1312767991) are subscribed and activated in the Content Manager, Advanced Vehicle Options will disable the spawn control for these vehicles, capacity and maximum speed settings, giving the priority to Improved Public Transport (IPT) or Transport Lines Manager (TLM)._
 
-Advanced Vehicle Manager will display the deactivation of these settings as per below screenshot._
+_Advanced Vehicle Manager will display the deactivation of these settings as per below screenshot._
 
 ![Combatibility](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Wiki/avo_general_overview_compatibility.png)
 
@@ -144,7 +144,7 @@ When starting a new game, Advanced Vehicle Options will load the settings from t
 
 If loading an existing game, Advanced Vehicle Options will load the settings from the savegame. 
 
-**Compatibility Info:** there has been a change in the data structure from version 1.8.5 to 1.9.0. Old savegames will always take over the settings from that savegame or configuration file. Please see [here](https://github.com/CityGecko/CS-AdvancedVehicleOptions/issues/20) for a workaround.
+_**Compatibility Info:**<br />_ there has been a change in the data structure from version 1.8.5 to 1.9.0. Old savegames will always take over the settings from that savegame or configuration file. Please see [here](https://github.com/CityGecko/CS-AdvancedVehicleOptions/issues/20) for a workaround._
 
 ***
 
