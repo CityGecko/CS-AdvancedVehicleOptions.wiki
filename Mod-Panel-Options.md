@@ -45,10 +45,7 @@ This is the Mod Option Panel. It can be accessed from the Game main menu, click 
     * [_Improved Public Transport_](https://steamcommunity.com/sharedfiles/filedetails/?id=928128676):
       if this mod is installed, it will take over the the capacity, the maximum speed and the spawn control settings from Advanced Vehicle Options. These vehicle settings can not longer be defined by AVO. Deactivate or uninstall _Improved Public Transport_ in the Content Manager to regain control. 
 
-    * Vehicle Trailer compatibility references last updated: vehicle asset creators have issues with creating trailers for articulated bus types. Cities Skylines does not yet support an additonal trailer attached to a bus. Therefore the asset creators have a workaround and a trailer for industry vehicles is attached. Doing this, the trailer will show up in a wrong category. Advanced Vehicle Options carries a reference list, which is used to re-categorize this wrong trailer type and list it properly under the correct category.
-    
-    This re-categorization is currently done for specified bus and trolley bus as well as some industrial trailers, which accidently have been tagged wrong by the author.
-    
-    The additional box will show the date and the version of Advanced Vehicle Option, when this reference list was revised.
-    
-    **Reporting vehicles:** If a vehicle is not categorized properly, please use this [Issue Logger](https://github.com/CityGecko/CS-AdvancedVehicleOptions/issues/19) to report them.
+    * Vehicle Trailer compatibility references last updated:  Vehicle asset creators have issues with creating trailers for articulated bus types. Cities Skylines does not yet support an additonal trailer attached to a bus. Therefore the asset creators have a workaround and a trailer for industry vehicles is attached. Doing this, the trailer will show up in a wrong category. Advanced Vehicle Options carries a reference list, which is used to re-categorize this wrong trailer type and list it properly under the correct category.          
+This re-categorization is currently done for specified bus and trolley bus as well as some industrial trailers, which accidently have been tagged wrong by the author.        
+The additional box will show the date and the version of Advanced Vehicle Option, when this reference list was revised.       
+**Reporting vehicles:** If a vehicle is not categorized properly, please use this [Issue Logger](https://github.com/CityGecko/CS-AdvancedVehicleOptions/issues/19) to report them.
