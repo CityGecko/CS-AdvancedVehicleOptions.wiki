@@ -1,4 +1,4 @@
-### Advanced Vehicle Options - General Overview
+## Advanced Vehicle Options - General Overview
 
 Click to the Advanced Vehicle Option button on the main Cities:Skylines toolbar to access the Gameplay Panel.
 
