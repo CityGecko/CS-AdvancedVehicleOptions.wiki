@@ -8,7 +8,29 @@ This is the General Gameplay Panel. Each section of the panel will be explained 
 
 ![General Mod Overview](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Wiki/avo_general_overview_avo.png)
 
-### Vehcile Categories
+### Vehicle Categories
+All vehicles in Cities:Skylines are categorized by the game itself. Advanced Vehicle Options will read the category and sort the vehicles, the user can select one of the categories to narrow down the results in the **Available Vehicles** list.
+
+Click to the category for selection and use your mouse wheel to scroll up and down.
+
+![Vehicle Categories Overview](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Wiki/avo_categories_overview_small.png)
+
+The following categories are currently maintained in Advanced Vehicle Options:
+
+* All Vehicles
+* Citizen - Cars, Citizen - Bicycle
+* Industry - Forestry, Industry - Farming, Industry - Ore, Industry - Oil, Industry - Fishing, Industry - Delivery, Industry - Factories
+* Police, Prison 
+* Fire Safety, Disaster Response
+* Healthcare, Deathcare
+* Garbage, Waste Transfer
+* Maintenance, Postal Service
+* Bus, Intercity Bus, Taxi, Metro, Tram, Monorail, Cable Car, Trolley Bus
+* Train - Cargo, Train - Passenger
+* Ship - Cargo, Ship - Cruise, Ship - Ferry
+* Plane - Cargo, Plane - Passenger, Local Air Traffic
+* Tourism & Tours
+* Launch Site, Natural
 
 ### Available Vehicles
 
@@ -38,7 +60,7 @@ Remove existing vehicles of the selected vehicle type from the map by clicking t
 
 ![Remove Driving Parking](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Wiki/avo_option_remove_driving_parking.png)
 
-Removing vehicles can not be reversed, but as long as the vehicle type is not disabled in the Available Vehicles list, the vehicles of this type will respawn.
+Removing vehicles can not be reversed, but as long as the vehicle type is not disabled in the **Available Vehicles** list, the vehicles of this type will respawn.
 
 
 ***
