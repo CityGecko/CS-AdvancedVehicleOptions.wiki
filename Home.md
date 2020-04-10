@@ -53,7 +53,7 @@ Compatibility towards More Vehicles, no more cargo train issues
 ***
 
 ### Directory
-[FAQ - Read before Asking](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/00-FAQ)<br />
+[FAQ - Good to know - Read before asking](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/00-FAQ)<br />
 [Chapter 1 - Advanced Vehicle Options - Cities Skylines Mod Option Panel settings](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/Mod-Panel-Options)<br />
 [Chapter 2 - Advanced Vehicle Options - General Settings](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/02-General-Overview)
 
