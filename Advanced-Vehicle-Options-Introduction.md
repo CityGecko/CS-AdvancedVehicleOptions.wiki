@@ -1,4 +1,4 @@
-Advanved Vehicle Options is a mod for Cities Skylines that allows the user to customize various options for all vehicles used inside the game. The mod allows changes to build-in vehicles (standard assets) and workshop vehicles.
+Advanced Vehicle Options is a mod for Cities Skylines that allows the user to customize various options for all vehicles used inside the game. The mod allows changes to build-in vehicles (standard assets) and workshop vehicles.
 ***
 **Advanced Vehicle Options can control:**
 * Maximum Speed                                       
@@ -13,3 +13,6 @@ Advanved Vehicle Options is a mod for Cities Skylines that allows the user to cu
 Limitations to certain paramaters will apply, if there are mods installed, which take also control over these paramaters. In this case, AVO will disable the functionality and gives the priority to this mod.
 
 See Advanced Vehicle Options Mod Option settings s for more details on compatibility.
+
+### Directory
+[Page 1 - Ad* vanced Vehicle Options - Cities Skylines Mod Panel settings](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/Mod-Panel-Options)
