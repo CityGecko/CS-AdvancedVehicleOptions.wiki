@@ -8,6 +8,8 @@ This is the General Gameplay Panel. Each section of the panel will be explained 
 
 ![General Mod Overview](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Wiki/avo_general_overview_avo.png)
 
+Jump to: [Vehicle Categories](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/02-General-Overview/_edit#vehicle-categories) - [Available Vehicles List](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/02-General-Overview/_edit#available-vehicles) - [Vehicle Search](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/02-General-Overview/_edit#vehicles-search) - [Vehicle Preview](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/02-General-Overview/_edit#vehicle-preview) - [Vehicle Locator](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/02-General-Overview/_edit#vehicle-locator) - [Vehicle Settings](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/02-General-Overview/_edit#vehicle-settings) - [Configuration](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/02-General-Overview/_edit#vehicle-configuration) - [Clear Vehicle Control](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/02-General-Overview/_edit#clear-vehicles-control)
+
 ***
 
 ### Vehicle Categories
@@ -37,6 +39,8 @@ The following categories are currently maintained in Advanced Vehicle Options:
 
 If a vehicle is not categorized properly, please use this [Issue Logger](https://github.com/CityGecko/CS-AdvancedVehicleOptions/issues/19) to report them.
 
+***
+
 ### Available Vehicles
 The Available Vehicle list will show all vehicles sorted into the selected category.
 
@@ -46,6 +50,8 @@ This list is populated with the following logic: First, all stock vehicle assets
 
 If a vehicle is not categorized properly, please use this [Issue Logger](https://github.com/CityGecko/CS-AdvancedVehicleOptions/issues/19) to report them.
 
+***
+
 ### Vehicles Search
 Advanced Vehicle Options allows to search for vehicles by name. Simply locate the search box and start typing.
 ![Search Box](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Wiki/avo_option_search.png)
@@ -54,6 +60,8 @@ In the below example the user is searching for the text "ford". The result is di
 
 ![Search Box Usage](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Wiki/avo_search_overview.png)
 
+***
+
 ### Vehicle Preview
 Advanced Vehicle Options will show a preview of the selected vehicle.
 
@@ -61,10 +69,14 @@ The preview model can be rotated by click&hold into the preview picture and movi
 
 ![Preview](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Wiki/avo_options_preview.png)
 
+***
+
 ### Vehicle Locator
 Advanced Vehicle Options can help to find spawned vehicles of the selected type. Click the blue position flag in the preview and Cities:Skylines will cycle through the existing vehicles of the selected type on the map. Each vehicle is displayed on the world map with a blue position flag.
 
 ![Locate Vehicles](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Wiki/avo_options_locator.png)
+
+***
 
 ### Vehicle Settings
 This section explains the settings for the vehicles. Most of them are self-explanatory, some needs additional information to understand, what Advanced Vehicle Options does.
@@ -93,8 +105,8 @@ An alternative to the direct hex value entry is to use the color picker. Simply 
 
 ![Color-Picker](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Wiki/avo_option_color_picker.png)
 
-**Compatibility Info**
-If the mod [Vehicle Color Expander](https://steamcommunity.com/sharedfiles/filedetails/?id=1818462177) is used, Advanced Vehicle Options will disable the color selection functionality and gives the color selection priority to Vehicle Color Expander.
+_**Compatibility Info: Vehicle Colors**<br />_
+_If the mod [Vehicle Color Expander](https://steamcommunity.com/sharedfiles/filedetails/?id=1818462177) is used, Advanced Vehicle Options will disable the color selection functionality and gives the color selection priority to Vehicle Color Expander._
 
 ![Color-VCX](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Wiki/avo_option_vcx.png)
 
@@ -102,12 +114,12 @@ If the mod [Vehicle Color Expander](https://steamcommunity.com/sharedfiles/filed
 
 ![Spawn Control](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Wiki/avo_option_spawn.png)
 
-**Compatibility Info**
-Cities Skylines has taken over the spawn capability for selected public transport vehicles. This includes at the time of game version 1.13.0-f8 (Sunset Harbor) the following vehicles: Bus, Trolley Bus, Tram, Monorail and Blimps. Advanced Vehicle Options will disable the spawn control for these vehicles, giving the priority to Cities:Skylines.
+_**Compatibility Info: Vehicle Spawning**<br />_
+_Cities Skylines has taken over the spawn capability for selected public transport vehicles. This includes at the time of game version 1.13.0-f8 (Sunset Harbor) the following vehicles: Bus, Trolley Bus, Tram, Monorail and Blimps. Advanced Vehicle Options will disable the spawn control for these vehicles, giving the priority to Cities:Skylines._
 
-If the mods [Improved Public Transport (by BloodyPenguin)](https://steamcommunity.com/sharedfiles/filedetails/?id=928128676) or [Transport Lines Manager (by Klyte)](https://steamcommunity.com/sharedfiles/filedetails/?id=1312767991) are subscribed and activated in the Content Manager, Advanced Vehicle Options will disable the spawn control for these vehicles, capacity and maximum speed settings, giving the priority to Improved Public Transport (IPT) or Transport Lines Manager (TLM).
+_If the mods [Improved Public Transport (by BloodyPenguin)](https://steamcommunity.com/sharedfiles/filedetails/?id=928128676) or [Transport Lines Manager (by Klyte)](https://steamcommunity.com/sharedfiles/filedetails/?id=1312767991) are subscribed and activated in the Content Manager, Advanced Vehicle Options will disable the spawn control for these vehicles, capacity and maximum speed settings, giving the priority to Improved Public Transport (IPT) or Transport Lines Manager (TLM).
 
-Advanced Vehicle Manager will display the deactivation of these settings as per below screenshot.
+Advanced Vehicle Manager will display the deactivation of these settings as per below screenshot._
 
 ![Combatibility](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Wiki/avo_general_overview_compatibility.png)
 
@@ -118,6 +130,8 @@ Advanced Vehicle Manager will display the deactivation of these settings as per 
 **Restore default** - This button will restore all settings to the standard asset settings.
 
 ![Restore](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Wiki/avo_option_restore.png)
+
+***
 
 ### Vehicle Configuration
 The buttons _Export_ and _Import_ allow to Save (exporting into a XML file) and Restore (importing from a XML file) the configuration. The configuration file is named _AdvancedVehicleOptionsUID.xml_ and can be found in the directory [SteamFolder]\SteamApps\common\Cities_Skylines\. 
@@ -131,6 +145,8 @@ When starting a new game, Advanced Vehicle Options will load the settings from t
 If loading an existing game, Advanced Vehicle Options will load the settings from the savegame. 
 
 **Compatibility Info:** there has been a change in the data structure from version 1.8.5 to 1.9.0. Old savegames will always take over the settings from that savegame or configuration file. Please see [here](https://github.com/CityGecko/CS-AdvancedVehicleOptions/issues/20) for a workaround.
+
+***
 
 ### Clear Vehicles Control
 Remove existing vehicles of the selected vehicle type from the map by clicking the buttons _Driving_ and _Parking_. A click to _Driving_, the game will remove all the vehicles of this type currently driving on the map, while a click to _Parking_, all vehicles of this type currently parked on the map will be removed.
