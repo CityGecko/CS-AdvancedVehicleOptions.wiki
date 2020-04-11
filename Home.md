@@ -20,6 +20,10 @@ See Advanced Vehicle Options Mod Option settings for more details on compatibili
 
 **Savegame compatibility information**<br />
 This mod can be safely removed without impact on the savegame. The AVO vehicle data is kept inside the save file but will not cause any harm, if Advanced Vehicle Options is not active.
+
+***
+### FAQ and Troubleshooting
+Read the FAQ section of this Wiki [here](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/03-Tutorial-Transport-Lines).
 ***
 
 ### History
