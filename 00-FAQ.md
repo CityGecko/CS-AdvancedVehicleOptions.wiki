@@ -6,6 +6,10 @@ As of today, this affects the following vehicles: Blimps, Bus, Trolleybus, Tram,
 
 Read [here](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/02.05-Vehicle-Settings) more information on this issue.
 
+Learn [here ](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/03-Tutorial-Transport-Lines) how to set up Transport Lines in the Cities:Skylines Transport Line manager.
+
+
+
 ## Asset Category Issues: Vehicle shows in a wrong category
 The vehicle asset author must assign a "service" and a "subservice" property in the ItemClass-Structure of the asset's VehicleInfo-Object. If the author has assigned a wrong property (e.g. the idea is to have a "farming" vehicle and by mistake the "oil" property is assigned), the asset will not show in "Farming", but in "Oil".
 
