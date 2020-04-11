@@ -1,6 +1,6 @@
 # Good to know - Read before asking
 ## Game spawns disabled vehicles
-The game itself (via the Transport Lines configuration) and mods like Improved Public Transport, Transport Line Manager or Service Vehicle Selector can still spawn disabled vehicles. This is intended behavior. Use these settings to configure which vehicles you want to spawn instead.
+The game itself (via the Cities:Skylines Transport Line manager) and mods like Improved Public Transport, Transport Line Manager or Service Vehicle Selector can still spawn disabled vehicles. This is intended behavior. Use these settings to configure which vehicles you want to spawn instead.
 
 As of today, this affects the following vehicles: Blimps, Bus, Trolleybus, Tram, Monorail. For other vehicles AVO should work as expected.
 
