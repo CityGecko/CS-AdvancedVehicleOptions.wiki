@@ -13,17 +13,29 @@ Read [here](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/02.05-Ve
 
 Learn [here ](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/03-Tutorial-Transport-Lines) how to set up Transport Lines in the Cities:Skylines Transport Line manager.
 
-## 03 Asset Category Issues: Vehicle shows in a wrong category
+## 03 Conflicting mods
+Certain mods may conflict settings or the intended behaviour of Advanced Vehicle Options. If you find a mod, which overrides the functionality of Advanced Vehicle Options, please post a comment oN Steam Workshop or here under issues. 
+
+Before posting, please make sure to...
+1. Run an audit with [Mod Compatibility Checker on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2034713132) and check on potential incompatibilities
+2. Disable all mods and only run a game with Advanced Vehicle Options
+3. Step by step enable other mods and check, if the issue shows up.
+
+In the past, mods concerning traffic control have shown incompatibilities, like More Vehicles, Improved Public Transport, Transport Lines Manager (all mentioned are fixed). Therefore it is very likely, that such kind of mods may cause a conflict.
+
+_Note: As of Apr 11, 2020 / 1.9.1 release there may be issues with the Metro Overhaul Mod as it is still not completely fixed for Sunset Harbor._
+
+## 04 Asset Category Issues: Vehicle shows in a wrong category
 The vehicle asset author must assign a "service" and a "subservice" property in the ItemClass-Structure of the asset's VehicleInfo-Object. If the author has assigned a wrong property (e.g. the idea is to have a "farming" vehicle and by mistake the "oil" property is assigned), the asset will not show in "Farming", but in "Oil".
 
 If the author has a two-part asset like a truck engine and a truck trailer, and does this mistake for the trailer, same issue happens; truck engine shows in "Farming", the trailer in "Oil". Unfortunately, this mod cannot fix such wrong asset category assignments. If you encounter such issue, this would be worth a comment towards the vehicle asset author.
 
 Read here for [here](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/02.01-Vehicle-Categories) for corrective actions.
 
-## 04 Savegame Compatibility
+## 05 Savegame Compatibility
 This mod can be safely removed without impact on the savegame. The AVO setting is kept inside the save file but will not cause any harm.
 
-## 05 User awareness on disabling vehicles
+## 06 User awareness on disabling vehicles
 Some of the Industry DLC vehicles do not have a dedicated service assignment (e.g. Farming or Mining). For the moment this affects the Delivery Truck, the Delivery Truck with Trailer, the Delivery Van and the Livestock Truck with Trailer.
 
 Do not deactivate these vehicles from spawning, as your own placed industries will never spawn any vehicle. The community needs to develop alternate vehicles with correct vehicle service, so that these vehicles can be replaced in future.
