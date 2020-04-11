@@ -23,7 +23,7 @@ This mod can be safely removed without impact on the savegame. The AVO vehicle d
 
 ***
 ### FAQ and Troubleshooting
-Read the FAQ section of this Wiki [here](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/03-Tutorial-Transport-Lines).
+Read the FAQ section of this Wiki [here](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/00-FAQ-&-Troubleshooting).
 ***
 
 ### History
