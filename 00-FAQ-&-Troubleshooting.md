@@ -4,7 +4,7 @@ Before asking any questions in the comment section, it is highly recommended to 
 
 [Mod Compatibility Checker on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2034713132)
 
-## 02 AVO Button shows "Spawning is managed by ..." and cannot be disabled
+## 02 AVO Button shows "Spawning is managed by Cities:Skylines / IPT / TLM" and cannot be disabled
 Since Campus DLC the Cities:Skylines Transport Line manager has taken over control over the following vehicles: Blimps, Bus, Trolleybus, Tram, Monorail and Metro. Improved Public Transport as well as Transport Line Manager use this ingame functionality to control the vehicle queue.
 
 No matter what the user selects in Advanced Vehicle Options, the game itself (or the mods) will spawn disabled vehicles. Due to this game behaviour, the Spawn Control for these vehicles was set to "always enabled", as it has no effect anyway on the game anymore.
