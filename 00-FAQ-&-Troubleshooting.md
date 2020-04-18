@@ -12,7 +12,7 @@ No matter what the user selects in Advanced Vehicle Options, the game itself (or
 Learn [here ](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/03-Tutorial-Transport-Lines) how to set up Transport Lines in the Cities:Skylines Transport Line manager.
 
 ## 03 AVO value fields showing "IPT" or "TLM"
-Improved Public Transport (IPT) and Transport Lines Manager (TLM) have own options to specify Maximum Speed and Capacity. If these mods are active, AVO will give the priority for changing these settings to IPT or TLM. If you still want to change the settins in AVO, go to the Mod Option Panel and deactive the "ITP Override" or "TLM Override" section. AVO will then allow you to change values. Please be aware of potential conflicts between the mods.
+Improved Public Transport (IPT) and Transport Lines Manager (TLM) have own options to specify Maximum Speed and Capacity. If these mods are active, AVO will give the priority for changing these settings to IPT or TLM. If you still want to change the settins in AVO, go to the [Mod Option Panel](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/01-Mod-Panel-Options) and deactive the "ITP Override" or "TLM Override" section. AVO will then allow you to change values. Please be aware of potential conflicts between the mods.
 
 ## 04 How to override settings blocked by IPT and TLM
 If user needs to override Improved Public Transport (IPT) and Transport Line Manager (TLM) settings for editing all values in Advanced Vehicle Options, go to the [Mod Option Panel](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/01-Mod-Panel-Options) and deactivate the related checkbox. Go back to the vehicle and start editing, but be aware of potential conflicts on the values.
