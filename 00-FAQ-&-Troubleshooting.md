@@ -14,7 +14,10 @@ Learn [here ](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/03-Tut
 ## 03 AVO value fields showing "IPT" or "TLM"
 Improved Public Transport (IPT) and Transport Lines Manager (TLM) have own options to specify Maximum Speed and Capacity. If these mods are active, AVO will give the priority for changing these settings to IPT or TLM. If you still want to change the settins in AVO, go to the Mod Option Panel and deactive the "ITP Override" or "TLM Override" section. AVO will then allow you to change values. Please be aware of potential conflicts between the mods.
 
-## 04 Game spawns disabled vehicles 
+## 04 How to override settings blocked by IPT and TLM
+If user needs to override Improved Public Transport (IPT) and Transport Line Manager (TLM) settings for editing all values in Advanced Vehicle Options, go to the [Mod Option Panel](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/01-Mod-Panel-Options) and deactivate the related checkbox. Go back to the vehicle and start editing, but be aware of potential conflicts on the values.
+
+## 05 Game spawns disabled vehicles 
 The game itself (via the Cities:Skylines Transport Line manager) and mods like Improved Public Transport, Transport Line Manager or Service Vehicle Selector can still spawn disabled vehicles. This is intended behavior. Use these settings to configure which vehicles you want to spawn instead.
 
 As of today, this affects the following vehicles: Blimps, Bus, Trolleybus, Tram, Monorail and Metro. For other vehicles AVO should work as expected.
@@ -22,9 +25,6 @@ As of today, this affects the following vehicles: Blimps, Bus, Trolleybus, Tram,
 Read [here](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/02.05-Vehicle-Settings) more information on this issue.
 
 Learn [here ](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/03-Tutorial-Transport-Lines) how to set up Transport Lines in the Cities:Skylines Transport Line manager.
-
-## 05 How to override settings blocked by IPT and TLM
-If user needs to override Improved Public Transport (IPT) and Transport Line Manager (TLM) settings for editing all values in Advanced Vehicle Options, go to the [Mod Option Panel](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/01-Mod-Panel-Options) and deactivate the related checkbox. Go back to the vehicle and start editing, but be aware of potential conflicts on the values.
 
 ## 06 Where can the Configuration File be found ?
 The location of the configuration file is cover in the section [Vehicle Configuration](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/02.06-Vehicle-Configuration).
