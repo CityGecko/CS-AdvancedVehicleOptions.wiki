@@ -37,8 +37,8 @@ The following features have been added or changed:
 
 ***
 
-**New:** Experimental - Mod support for "IsLargeVehicle" flag used by IsBigTruck created by MacSergey. You need the mod installed, if a vehicle is flagged as "Large Vehicle" the IsBigTruck mod should not send this vehicle to small buildings. Please contact MacSergey for any issues, AVO only sets the flag !<br /><br /><br />
-Subscribe to the IsBigTruck mod [here](https://steamcommunity.com/sharedfiles/filedetails/?id=2069057130)<br />
+**New:** Experimental - Mod support for "IsLargeVehicle" flag used by IsBigTruck created by MacSergey. You need the mod installed, if a vehicle is flagged as "Large Vehicle" the IsBigTruck mod should not send this vehicle to small buildings. Please contact MacSergey for any issues, AVO only sets the flag !<br />
+Subscribe to the IsBigTruck mod [here](https://steamcommunity.com/sharedfiles/filedetails/?id=2069057130)<br /><br />
 ![](https://i.imgur.com/p6mQ5KY.png)
 
 ***
