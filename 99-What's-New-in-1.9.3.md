@@ -13,7 +13,7 @@ _**The following features have been added or changed or removed.**_
 
 ***
 
-**New:** Button for accessing directly the Cities Skylines Transport Line Overview panel instead of informing that "Spawning is controlled by Cities Skylines, IPT or TLM". User can now directly change<br />
+**New:** Button for accessing directly the Cities Skylines Transport Line Overview panel instead of informing that "Spawning is controlled by Cities Skylines, IPT or TLM". User can now directly open the Line Overview and change the desired vehicle.<br />
 **New:** Small help buttion sending the user to a new section for Spawning Explanation.<br /><br />
 ![](https://i.imgur.com/mA7QTWB.png)
 
