@@ -1,43 +1,62 @@
 ### What's new in this version ?
 The following features have been added or changed:
 
-New: Button for Reset full configuration / all customized settings
-New: Export now reports back, where the configuration file is located
-Changed: "Restore Default" is now "Default Value" for a vehicle type. Moved down to Remove Driving & Parked section.
-Changed: Section now called "Actions For".
+**Changed:** Section for Configuration now called "Actions for Vehicle Configuration".<br />
+**New:** Button for Reset full configuration / all customized settings<br />
+**New:** Export now reports back, where the configuration file is located<br /><br />
+**Changed:** Section now called "Actions For".<br />
+**Changed:** "Restore Default" is now "Default Values" for a vehicle type. Moved down to Remove Driving & Parked section.<br />
+
 ![](https://i.imgur.com/S9rxbds.png)
 
-New: Button for accessing directly the Cities Skylines Transport Line Overview panel instead of informing that "Spawning is controlled by Cities Skylines, IPT or TLM". User can now directly change
-New: Small help buttion sending the user to a new section for Spawning Explanation.
+***
+
+**New:** Button for accessing directly the Cities Skylines Transport Line Overview panel instead of informing that "Spawning is controlled by Cities Skylines, IPT or TLM". User can now directly change<br />
+**New:** Small help buttion sending the user to a new section for Spawning Explanation.<br />
 ![](https://i.imgur.com/mA7QTWB.png)
 
-New: Full support for Fishing
+***
+
+**New:** Full support for Fishing<br />
 ![](https://i.imgur.com/UtkKFSi.png)
 
-New: Support for enhanced vehicle properties (eg. pumping rate, travel distance, criminal rate, fishing rate and more)
+***
+
+**New:** Support for enhanced vehicle properties (eg. pumping rate, travel distance, criminal rate, fishing rate and more)<br />
 ![](https://i.imgur.com/c3xJ6Hz.png)
 
-New: When pressing SHIFT on the location tag, AVO will directly zoom to the next available car. If SHIFT is not pressed, it will only center to the selected vehicle.
+***
+
+**New:** When pressing SHIFT on the location tag, AVO will directly zoom to the next available car. If SHIFT is not pressed, it will only center to the selected vehicle.<br />
 ![](https://i.imgur.com/MimE0lM.png)
 
-New: Remove the currently located vehicle 
+***
+
+**New:** Remove the currently located vehicle <br />
 ![](https://i.imgur.com/FICalBN.png)
 
-New: Experimental - Mod support for "IsLargeVehicle" flag used by IsBigTruck created by MacSergey. You need the mod installed, if a vehicle is flagged as "Large Vehicle" the IsBigTruck mod should not send this vehicle to small buildings. Please contact MacSergey for any issues, AVO only sets the flag !
+***
+
+**New:** Experimental - Mod support for "IsLargeVehicle" flag used by IsBigTruck created by MacSergey. You need the mod installed, if a vehicle is flagged as "Large Vehicle" the IsBigTruck mod should not send this vehicle to small buildings. Please contact MacSergey for any issues, AVO only sets the flag !<br />
 ![](https://i.imgur.com/p6mQ5KY.png)
 
-Change: AVO will no longer block setting changes, if Improved Public Transport or Transport Lines Manager is present. Instead it will color shared fields in red to warn the user, that this may result in compatibility issues.
+***
+
+**Change:** AVO will no longer block setting changes, if Improved Public Transport or Transport Lines Manager is present. Instead it will color shared fields in red to warn the user, that this may result in compatibility issues.<br />
 ![](https://i.imgur.com/uWuo1DT.png)
 
-Change: AVO will no longer allow to disable "Bus trailers" from the trailer itself. Reason for that is that the bus trailer is a re-assigned industrial vehicle. However, disabling the main vehicle will disable also the trailer.
+***
+
+**Change:** AVO will no longer allow to disable "Bus trailers" from the trailer itself. Reason for that is that the bus trailer is a re-assigned industrial vehicle. However, disabling the main vehicle will disable also the trailer.<br />
 ![](https://i.imgur.com/ECAlTBv.png)
 
-Change: Compatibility settings will be only displayed, if the connecting mod is installed and active (Vehicle Color Extender, IsBigVehicle). 
-Removed: Optionsfor Improved Public Transport and Transport Lines Manager have been removed.
-New: Settings for warnings (affected by Improved Public Transport and Transport Lines Manager) activate/deactive the red color coding in shared data fields.
+***
+
+**Change:** Compatibility settings will be only displayed, if the connecting mod is installed and active (Vehicle Color Extender, IsBigVehicle). <br />
+**Removed:** Optionsfor Improved Public Transport and Transport Lines Manager have been removed.<br />
+**New:** Settings for warnings (affected by Improved Public Transport and Transport Lines Manager) activate/deactive the red color coding in shared data fields.<br />
 ![](https://i.imgur.com/JFNSNxR.png)
-
-
+<br />
 ### [Go back to the Home page](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki)
 
 (https://imgur.com/a/hK8dCYt)
