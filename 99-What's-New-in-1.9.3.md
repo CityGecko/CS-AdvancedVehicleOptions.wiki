@@ -1,5 +1,5 @@
 ### What's new in this version ?
-_**The following features have been added or changed:**_
+_**The following features have been added or changed or removed.**
 
 ***
 
