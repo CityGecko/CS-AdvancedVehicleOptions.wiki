@@ -62,5 +62,4 @@ Subscribe to the IsBigTruck mod [here](https://steamcommunity.com/sharedfiles/fi
 <br />
 ### [Go back to the Home page](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki)
 
-All pictures are currently saved here: (https://imgur.com/a/hK8dCYt)
 
