@@ -1,6 +1,8 @@
 ### What's new in this version ?
 _**The following features have been added or changed:**_
 
+***
+
 **Changed:** Section for Configuration now called "Actions for Vehicle Configuration".<br />
 **New:** Button for Reset full configuration / all customized settings<br />
 **New:** Export now reports back, where the configuration file is located<br />
