@@ -18,13 +18,13 @@ The following features have been added or changed:
 ***
 
 **New:** Full support for Fishing<br />
-**Change:** Capacity will be adapted to what kind of vehicle it is, eg. Public transport will show Passenger while Industry shows Cargo and Postal Service reflects Mail.<br /><br />
+**Change:** Capacity description label will be adapted to what kind of vehicle it is, eg. Public transport will show Passenger while Industry shows Cargo and Postal Service reflects Mail.<br /><br />
 ![](https://i.imgur.com/UtkKFSi.png)
 
 ***
 
 **New:** Support for enhanced vehicle properties (eg. pumping rate, travel distance, criminal rate, fishing rate and more)<br />
-**Change:** Capacity will be adapted to what kind of vehicle it is, eg. Public transport will show Passenger while Industry shows Cargo and Postal Service reflects Mail.<br /><br />
+**Change:** Capacity description label will be adapted to what kind of vehicle it is, eg. Public transport will show Passenger while Industry shows Cargo and Postal Service reflects Mail.<br /><br />
 ![](https://i.imgur.com/c3xJ6Hz.png)
 
 ***
