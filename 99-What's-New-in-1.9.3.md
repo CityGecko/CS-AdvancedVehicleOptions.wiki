@@ -58,8 +58,8 @@ Subscribe to the IsBigTruck mod [here](https://steamcommunity.com/sharedfiles/fi
 ***
 
 **Change:** Compatibility settings will be only displayed, if the connecting mod is installed and active (Vehicle Color Extender, IsBigVehicle). <br />
-**Removed:** Optionsfor Improved Public Transport and Transport Lines Manager have been removed.<br />
-**New:** Settings for warnings (affected by Improved Public Transport and Transport Lines Manager) activate/deactive the red color coding in shared data fields.<br /><br />
+**Removed:** Checkbox Options for Improved Public Transport and Transport Lines Manager have been removed.<br />
+**New:** Settings for warnings (triggered by Improved Public Transport and Transport Lines Manager) activate/deactive the red color coding in shared data fields.<br /><br />
 ![](https://i.imgur.com/JFNSNxR.png)
 <br />
 ### [Go back to the Home page](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki)
