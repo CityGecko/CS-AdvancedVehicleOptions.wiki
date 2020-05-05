@@ -31,7 +31,7 @@ _**The following features have been added or changed or removed.**_
 
 ***
 
-**New:** When pressing SHIFT on the location tag, AVO will directly zoom to the next available car. If SHIFT is not pressed, it will only center to the selected vehicle.<br /><br />
+**New:** When pressing SHIFT on the location tag, AVO will directly zoom to the next available vehicle. If SHIFT is not pressed, it will only center to the next available vehicle.<br /><br />
 ![](https://i.imgur.com/MimE0lM.png)
 
 ***
@@ -41,13 +41,13 @@ _**The following features have been added or changed or removed.**_
 
 ***
 
-**New:** Experimental - Mod support for "IsLargeVehicle" flag used by IsBigTruck created by MacSergey. You need the mod installed, if a vehicle is flagged as "Large Vehicle" the IsBigTruck mod should not send this vehicle to small buildings. Please contact MacSergey for any issues, AVO only sets the flag !<br /><br />
-Subscribe to the IsBigTruck mod [here](https://steamcommunity.com/sharedfiles/filedetails/?id=2069057130)<br /><br />
+**New:** Experimental -- Mod support NoBigTruck created by MacSergey using the "IsLargeVehicle" flag. You need the mod  NoBigTruck installed to make this work. If a vehicle is flagged as "Large Vehicle" the IsBigTruck mod should not send this vehicle to small buildings. Please contact MacSergey for any issues, AVO only sets the flag.<br /><br />
+Subscribe to the NoBigTruck mod [here](https://steamcommunity.com/sharedfiles/filedetails/?id=2069057130)<br /><br />
 ![](https://i.imgur.com/p6mQ5KY.png)
 
 ***
 
-**Change:** AVO will no longer block setting changes, if Improved Public Transport or Transport Lines Manager is present. Instead it will color shared fields in red to warn the user, that this may result in compatibility issues.<br /><br />
+**Change:** AVO will no longer block setting changes, if Improved Public Transport or Transport Lines Manager are present. Instead it will color shared fields in red to warn the user, that this may result in compatibility issues.<br /><br />
 ![](https://i.imgur.com/uWuo1DT.png)
 
 ***
@@ -57,7 +57,7 @@ Subscribe to the IsBigTruck mod [here](https://steamcommunity.com/sharedfiles/fi
 
 ***
 
-**Change:** Compatibility settings will be only displayed, if the connecting mod is installed and active (Vehicle Color Extender, IsBigVehicle). <br />
+**Change:** Compatibility settings will be only displayed, if the related mod is installed and active (Vehicle Color Extender, IsBigVehicle). <br />
 **Removed:** Checkbox Options for Improved Public Transport and Transport Lines Manager have been removed.<br />
 **New:** Settings for warnings (triggered by Improved Public Transport and Transport Lines Manager) activate/deactive the red color coding in shared data fields.<br /><br />
 ![](https://i.imgur.com/JFNSNxR.png)
