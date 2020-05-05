@@ -4,7 +4,7 @@ The following features have been added or changed:
 **Changed:** Section for Configuration now called "Actions for Vehicle Configuration".<br />
 **New:** Button for Reset full configuration / all customized settings<br />
 **New:** Export now reports back, where the configuration file is located<br />
-**Changed:** Section "Remove Vehicles" now called "Actions For".<br />
+**Changed:** Section "Remove Vehicles" now called "Actions For + Vehicle Type".<br />
 **Changed:** "Restore Default" is now "Default Values" for a vehicle type. Moved down to Remove Driving & Parked section.<br />
 
 ![](https://i.imgur.com/S9rxbds.png)
