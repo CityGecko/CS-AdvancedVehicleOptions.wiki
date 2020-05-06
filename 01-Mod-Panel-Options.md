@@ -43,7 +43,7 @@ This sections controls the behaviour of Advanced Vehicle Options, when it detect
 
 Each setting will inform you, if a certain mod is installed and activated in the Content Manager.
 
-![Compatibility Options](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Wiki/avo_options_compatbility.png)
+![Compatibility Options](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Wiki/avo_options_compatibility.png)
 
 * [**Vehicle Color Expander**](https://steamcommunity.com/sharedfiles/filedetails/?id=1818462177)<br />
 If this mod is installed, it will take over the vehicle color settings from Advanced Vehicle Options. Colors for vehicles can not longer be defined by AVO.<br /><br />
