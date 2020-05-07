@@ -49,19 +49,17 @@ Each setting will inform you, if a certain mod is installed and activated in the
 
 ![Compatibility Options](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Wiki/avo_options_compatibility.png)
 
-* [**Vehicle Color Expander**](https://steamcommunity.com/sharedfiles/filedetails/?id=1818462177)<br />
-If this mod is installed, it will take over the vehicle color settings from Advanced Vehicle Options. Colors for vehicles can not longer be defined by AVO.
+* **Display Compatibility Warnings for Mods**
+If this option is active, Advanced Vehicle Option will display warnings when it detects the mods [Improved Public Transport](https://steamcommunity.com/sharedfiles/filedetails/?id=928128676) and [Transport Lines Manager](https://steamcommunity.com/sharedfiles/filedetails/?id=1312767991).<br /><br />
+Values, which are shared between these modifications, will be displayed in red color. The user should decide in which mod the changes should be made. Be aware of potential compatibility issues.<br /><br />
+If disabled, no warning color will be displayed.
+
+* **Vehicle Color Expander: Priority over AVO vehicle coloring**<br />
+If [**Vehicle Color Expander**](https://steamcommunity.com/sharedfiles/filedetails/?id=1818462177) is active, it will take over the vehicle color settings from Advanced Vehicle Options. Colors for vehicles can not longer be defined by AVO.
 
 Setting is permanent and cannot be disabled by the user. Deactivate or uninstall Vehicle Color Expander in the Content Manager to regain control.
-
-* [**Transport Lines Manager**](https://steamcommunity.com/sharedfiles/filedetails/?id=1312767991)<br /> 
-If this mod is installed, it will take over the the capacity and the spawn control settings from Advanced Vehicle Options. Some vehicle settings can not longer be defined by AVO. <br /><br />
-Setting can be disabled by the user to override; be aware of potential conflicts. Deactivate or uninstall the _Transport Lines Manager_ in the Content Manager to regain control. 
-
-* [**Improved Public Transport**](https://steamcommunity.com/sharedfiles/filedetails/?id=928128676)<br />
-If this mod is installed, it will take over the the capacity, the maximum speed and the spawn control settings from Advanced Vehicle Options. Some vehicle settings can not longer be defined by AVO. <br /><br />
-Setting can be disabled by the user to override; be aware of potential conflicts. Deactivate or uninstall _Improved Public Transport_ in the Content Manager to regain control. 
 <br /><br />
+
 _Compatibility Info: Vehicle Spawning_<br />
 _Cities Skylines has taken over the spawn capability for selected public transport vehicles. This includes at the time of game version 1.13.0-f8 (Sunset Harbor) the following vehicles: Bus, Trolley Bus, Tram, Metro, Monorail and Blimps. Advanced Vehicle Options will disable the spawn control for these vehicles, giving the priority to Cities:Skylines (or if activated to IPT and TLM)._
 
