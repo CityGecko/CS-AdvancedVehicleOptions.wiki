@@ -53,14 +53,11 @@ Each setting will inform you, if a certain mod is installed and activated in the
 If this option is active, Advanced Vehicle Option will display warnings when it detects the mods [Improved Public Transport](https://steamcommunity.com/sharedfiles/filedetails/?id=928128676) and [Transport Lines Manager](https://steamcommunity.com/sharedfiles/filedetails/?id=1312767991). Values, which are shared between these modifications, will be displayed in red color. The user should decide in which mod the changes should be made. Be aware of potential compatibility issues. If disabled, no warning color will be displayed.
 
 **Vehicle Color Expander: Priority over AVO vehicle coloring**<br />
-If [Vehicle Color Expander](https://steamcommunity.com/sharedfiles/filedetails/?id=1818462177) is active, it will take over the vehicle color settings from Advanced Vehicle Options. Colors for vehicles can not longer be defined by AVO.<br />
+If the mod [Vehicle Color Expander](https://steamcommunity.com/sharedfiles/filedetails/?id=1818462177) is active, it will take over the vehicle color settings from Advanced Vehicle Options. Colors for vehicles can not longer be defined by AVO.<br />
 Setting is permanent and cannot be disabled by the user. Deactivate or uninstall Vehicle Color Expander in the Content Manager to regain control.
 
 **No Big Trucks: Classify Generic Industry vehicles as Large Vehicle**<br />
-If [No Big Truck](https://steamcommunity.com/sharedfiles/filedetails/?id=2069057130) is active, Advanced Vehicle Options will allow to set the Large Vehicle flag to Industry Delivery vehicles. For more usage on this flag, please follow the link to No Big Trucks.
-
-_Compatibility Info: Vehicle Spawning_<br />
-_Cities Skylines has taken over the spawn capability for selected public transport vehicles. This includes at the time of game version 1.13.0-f8 (Sunset Harbor) the following vehicles: Bus, Trolley Bus, Tram, Metro, Monorail and Blimps. Advanced Vehicle Options will disable the spawn control for these vehicles, giving the priority to Cities:Skylines (or if activated to IPT and TLM)._
+If the mod [No Big Truck](https://steamcommunity.com/sharedfiles/filedetails/?id=2069057130) is active, Advanced Vehicle Options will allow to set the Large Vehicle flag to Industry Delivery vehicles. For more usage on this flag, please follow the link to No Big Trucks.
 
 * **Vehicle Trailer compatibility references last updated**<br />
 Vehicle asset creators have issues with creating trailers for articulated bus types. Cities Skylines does not yet support an additonal trailer attached to a bus. Therefore the asset creators have a workaround and a trailer for industry vehicles is attached. Doing this, the trailer will show up in a wrong category. Advanced Vehicle Options carries a reference list, which is used to re-categorize this wrong trailer type and list it properly under the correct category. This re-categorization is currently done for specified bus and trolley bus as well as some industrial trailers, which accidently have been tagged wrong by the author.<br /><br />The additional box will show the date and the version of Advanced Vehicle Option, when this reference list was revised.<br /><br />
