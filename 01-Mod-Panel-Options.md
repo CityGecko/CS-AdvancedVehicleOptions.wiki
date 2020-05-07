@@ -28,27 +28,31 @@ If selected, the mod will no longer raise a warning, if the user have a category
 ![Game Balancing Options](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Wiki/avo_options_game_balancing.png)
  
 * Display Miles per Hour (mph) instead of Kilometer per Hour (km/h): Changes the displayed unit of speed used in Advanced Vehicle Options. Speed units will also be converted from km/h to mph by using a conversion rate of 1,609344.
+  
+  _This setting is purely cosmetic and will not have an impact on the gameplay._
 
 * Enable capacity values for non-cargo and non-passenger vehicles: Certain vehicles have instead a cargo load or passenger capacity value a specific value for the intended task:
 
--- Fire Engines have a Firefighting Rate capacity; with a higher rate, fires will be extinguished faster (and vice versa)
--- Police Cars have a Crime Rate capacity; with a higher rate, the crime in the neighborhood will be decreased (and vice versa)
--- Maintenance Vehicles have a Maintainence Rate capacity; with a higher rate, the maintainence is more efficent (and vice versa)
+  - Fire Engines have a Firefighting Rate capacity; with a higher rate, fires will be extinguished faster (and vice versa)
+  - Police Cars have a Crime Rate capacity; with a higher rate, the crime in the neighborhood will be decreased (and vice versa)
+  - Maintenance Vehicles have a Maintainence Rate capacity; with a higher rate, the maintainence is more efficent (and vice versa)
 
-All changes in the settings have an impact on the game balance, thus it is not recommended to change these values. Default setting is "deactivated".
+  _All changes in the vehicle settings have an impact on the game balance, thus it is not recommended to change these values. Default setting is "deactivated"._
 
 ***
 
 ### **Section "Compatibility"**
 
-This sections controls the behaviour of Advanced Vehicle Options, when it detects, that there are other mods installed, which interfere with the vehicle settings. In this case, the priority for changing settings will be given to the additional mod and the internal capability is disabled.
+This sections controls the behaviour of Advanced Vehicle Options, when it detects, that there are other mods installed, which interfere with the vehicle settings. In this case, user will be warned with colors or the priority for changing settings will be given to the additional mod and the internal capability is disabled.
 
 Each setting will inform you, if a certain mod is installed and activated in the Content Manager.
 
 ![Compatibility Options](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Wiki/avo_options_compatibility.png)
 
-* [**Vehicle Color Expander**](https://steamcommunity.com/sharedfiles/filedetails/?id=1818462177)<br />
-If this mod is installed, it will take over the vehicle color settings from Advanced Vehicle Options. Colors for vehicles can not longer be defined by AVO.<br /><br />
+* [**Display Compatibility Warnings**](https://steamcommunity.com/sharedfiles/filedetails/?id=1818462177)<br />
+If the mods [Improved Public Transport](https://steamcommunity.com/sharedfiles/filedetails/?id=928128676)
+
+mod is installed, it will take over the vehicle color settings from Advanced Vehicle Options. Colors for vehicles can not longer be defined by AVO.<br /><br />
 Setting is permanent and cannot be disabled by the user. Deactivate or uninstall _Vehicle Color Expander_ in the Content Manager to regain control. 
 
 * [**Transport Lines Manager**](https://steamcommunity.com/sharedfiles/filedetails/?id=1312767991)<br /> 
