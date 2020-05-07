@@ -28,8 +28,8 @@ Read the FAQ section of this Wiki [here](https://github.com/CityGecko/CS-Advance
 ***
 
 ### History
-**CS-AdvancedVehicleOptions 1.9.3&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(May 10, 2020)**
-...
+**CS-AdvancedVehicleOptions 1.9.3&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(May 10, 2020)**<br />
+...<br /><br />
 
 ### History
 **CS-AdvancedVehicleOptions 1.9.2&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(Apr 11, 2020)**
