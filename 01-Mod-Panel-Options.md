@@ -61,7 +61,7 @@ Setting is permanent and cannot be disabled by the user. Deactivate or uninstall
 **No Big Trucks: Classify Generic Industry vehicles as Large Vehicle**<br />
 If the mod [No Big Truck](https://steamcommunity.com/sharedfiles/filedetails/?id=2069057130) is active, Advanced Vehicle Options will allow to set the Large Vehicle flag to Industry Delivery vehicles. For more usage on this flag, please follow the link to No Big Trucks.
 
-* **Vehicle Trailer compatibility references last updated**<br />
+**Vehicle Trailer compatibility references last updated**<br />
 Vehicle asset creators have issues with creating trailers for articulated bus types. Cities Skylines does not yet support an additonal trailer attached to a bus. Therefore the asset creators have a workaround and a trailer for industry vehicles is attached. Doing this, the trailer will show up in a wrong category. Advanced Vehicle Options carries a reference list, which is used to re-categorize this wrong trailer type and list it properly under the correct category. This re-categorization is currently done for specified bus and trolley bus as well as some industrial trailers, which accidently have been tagged wrong by the author.<br /><br />The additional box will show the date and the version of Advanced Vehicle Option, when this reference list was revised.<br /><br />
 **Reporting wrong vehicles and trailers**<br />
 If a vehicle is not categorized properly, please use this [Issue Logger](https://github.com/CityGecko/CS-AdvancedVehicleOptions/issues/19) to report them.
