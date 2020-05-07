@@ -27,11 +27,11 @@ If selected, the mod will no longer raise a warning, if the user have a category
 
 ![Game Balancing Options](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Wiki/avo_options_game_balancing.png)
  
-* Display Miles per Hour (mph) instead of Kilometer per Hour (km/h): Changes the displayed unit of speed used in Advanced Vehicle Options. Speed units will also be converted from km/h to mph by using a conversion rate of 1,609344.
+* **Display Miles per Hour (mph) instead of Kilometer per Hour (km/h)**: Changes the displayed unit of speed used in Advanced Vehicle Options. Speed units will also be converted from km/h to mph by using a conversion rate of 1,609344.
   
-  _This setting is purely cosmetic and will not have an impact on the gameplay._
+  _This setting is purely cosmetic and will not have an impact on the gameplay balance._
 
-* Enable capacity values for non-cargo and non-passenger vehicles: Certain vehicles have instead a cargo load or passenger capacity value a specific value for the intended task:
+* **Enable capacity values for non-cargo and non-passenger vehicles**: Certain vehicles have instead a cargo load or passenger capacity value a specific value for the intended task:
 
   - Fire Engines have a Firefighting Rate capacity; with a higher rate, fires will be extinguished faster (and vice versa)
   - Police Cars have a Crime Rate capacity; with a higher rate, the crime in the neighborhood will be decreased (and vice versa)
