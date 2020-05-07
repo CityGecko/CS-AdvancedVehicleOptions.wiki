@@ -14,10 +14,10 @@ This is the General Gameplay Panel. Each section of the panel will be explained 
 [Available Vehicles](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/02.02-Available-Vehicles) - 
 [Vehicle Configuration](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/02.06-Vehicle-Configuration) <br /> 
 [Vehicle Search](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/02.04-Vehicle-Preview-&-Locator)  <br />
-[Vehicle Locator](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/02.04-Vehicle-Preview-&-Locator) -
-[Vehicle Preview](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/02.04-Vehicle-Preview-&-Locator) - 
+[Vehicle Remover & Locator](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/02.04-Vehicle-Preview,-Remover-and-Locator) -
+[Vehicle Preview](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/02.04-Vehicle-Preview,-Remover-and-Locator) - 
 [Vehicle Settings](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/02.05-Vehicle-Settings) -
-[Clear Vehicle Control](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/02.07-Clear-Vehicles-Control)
+[Vehicle Actions](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/02.07-Vehicle-Actions)
 
 ***
 
