@@ -49,14 +49,13 @@ Each setting will inform you, if a certain mod is installed and activated in the
 
 ![Compatibility Options](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Wiki/avo_options_compatibility.png)
 
-* **Display Compatibility Warnings for Mods**
+* **Display Compatibility Warnings for Mods**<br />
 If this option is active, Advanced Vehicle Option will display warnings when it detects the mods [Improved Public Transport](https://steamcommunity.com/sharedfiles/filedetails/?id=928128676) and [Transport Lines Manager](https://steamcommunity.com/sharedfiles/filedetails/?id=1312767991).<br /><br />
 Values, which are shared between these modifications, will be displayed in red color. The user should decide in which mod the changes should be made. Be aware of potential compatibility issues.<br /><br />
 If disabled, no warning color will be displayed.
 
 * **Vehicle Color Expander: Priority over AVO vehicle coloring**<br />
-If [**Vehicle Color Expander**](https://steamcommunity.com/sharedfiles/filedetails/?id=1818462177) is active, it will take over the vehicle color settings from Advanced Vehicle Options. Colors for vehicles can not longer be defined by AVO.
-
+If [**Vehicle Color Expander**](https://steamcommunity.com/sharedfiles/filedetails/?id=1818462177) is active, it will take over the vehicle color settings from Advanced Vehicle Options. Colors for vehicles can not longer be defined by AVO.<br />
 Setting is permanent and cannot be disabled by the user. Deactivate or uninstall Vehicle Color Expander in the Content Manager to regain control.
 <br /><br />
 
