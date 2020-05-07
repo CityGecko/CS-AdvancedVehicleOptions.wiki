@@ -49,11 +49,10 @@ Each setting will inform you, if a certain mod is installed and activated in the
 
 ![Compatibility Options](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Wiki/avo_options_compatibility.png)
 
-* [**Display Compatibility Warnings**](https://steamcommunity.com/sharedfiles/filedetails/?id=1818462177)<br />
-If the mods [Improved Public Transport](https://steamcommunity.com/sharedfiles/filedetails/?id=928128676)
+* [**Vehicle Color Expander**](https://steamcommunity.com/sharedfiles/filedetails/?id=1818462177)<br />
+If this mod is installed, it will take over the vehicle color settings from Advanced Vehicle Options. Colors for vehicles can not longer be defined by AVO.
 
-mod is installed, it will take over the vehicle color settings from Advanced Vehicle Options. Colors for vehicles can not longer be defined by AVO.<br /><br />
-Setting is permanent and cannot be disabled by the user. Deactivate or uninstall _Vehicle Color Expander_ in the Content Manager to regain control. 
+Setting is permanent and cannot be disabled by the user. Deactivate or uninstall Vehicle Color Expander in the Content Manager to regain control.
 
 * [**Transport Lines Manager**](https://steamcommunity.com/sharedfiles/filedetails/?id=1312767991)<br /> 
 If this mod is installed, it will take over the the capacity and the spawn control settings from Advanced Vehicle Options. Some vehicle settings can not longer be defined by AVO. <br /><br />
