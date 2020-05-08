@@ -37,7 +37,7 @@ Read the FAQ section of this Wiki [here](https://github.com/CityGecko/CS-Advance
 **Changed:** AVO will no longer block setting changes, if Improved Public Transport or Transport Lines Manager are present. Instead it will color shared fields in red to warn the user, that this may result in compatibility issues.<br />
 **Changed:** AVO will no longer allow to disable "Bus trailers" from the trailer itself. Reason for that is that the bus trailer is a re-assigned industrial vehicle. However, disabling the main vehicle will disable also the trailer.<br />
 **Changed:** Compatibility settings will be only displayed, if the related mod is installed and active (Vehicle Color Extender, IsBigVehicle).<br />
-**Changed:** Full support for Fishing.<br />
+**Changed / Fix:** Full support for Fishing.<br />
 
 **New:** Button for Reset full configuration / all customized settings.<br />
 **New:** Export now reports back, where the configuration file is located.<br />
