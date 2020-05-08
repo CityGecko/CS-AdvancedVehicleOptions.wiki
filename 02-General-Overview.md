@@ -11,7 +11,7 @@ This is the General Gameplay Panel. Each section of the panel will be explained 
 ***
 **Click below links for detailed information:**<br />
 [Vehicle Categories](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/02.01-Vehicle-Categories)  - 
-[Available Vehicles](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/02.02-Available-Vehicles) - 
+[Vehicle List](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/02.02-Available-Vehicles) - 
 [Vehicle Configuration](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/02.06-Vehicle-Configuration) <br /> 
 [Vehicle Search](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/02.04-Vehicle-Preview-&-Locator)  <br />
 [Vehicle Remover & Locator](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/02.04-Vehicle-Preview,-Remover-and-Locator) -
