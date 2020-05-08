@@ -28,7 +28,7 @@ Read the FAQ section of this Wiki [here](https://github.com/CityGecko/CS-Advance
 ***
 
 ### History
-**CS-AdvancedVehicleOptions 1.9.3&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(May 10, 2020)**<br /><br />
+**CS-AdvancedVehicleOptions 1.9.3&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(May 10, 2020)**<br />
 
 **Changed:** Section for Configuration now called "Actions for Vehicle Configuration".<br />
 **Changed:** Section "Remove Vehicles" now called "Actions For + Vehicle Type".<br />
