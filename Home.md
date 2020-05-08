@@ -50,20 +50,22 @@ Vehicle Locator & Remover
 * New - Remove the previously located vehicle.
 
 Mod Compatibility
-* Change: AVO will no longer block setting changes, if Improved Public Transport or Transport Lines Manager are present. Instead it will color shared fields in red to warn the user, that this may result in compatibility issues.
-* Change: Settings for warnings (triggered by Improved Public Transport and Transport Lines Manager) activate/deactivate the red color coding in shared data fields.
-* Removed: Checkbox Options for Improved Public Transport and Transport Lines Manager have been removed.
+* Change - AVO will no longer block setting changes, if Improved Public Transport or Transport Lines Manager are present. Instead it will color shared fields in red to warn the user, that this may result in compatibility issues.
+* Change - Settings for warnings (triggered by Improved Public Transport and Transport Lines Manager) activate/deactivate the red color coding in shared data fields.
+* Removed - Checkbox Options for Improved Public Transport and Transport Lines Manager have been removed.
 
 Vehicle Spawning
-* New: Button for accessing directly the Cities Skylines Transport Line Overview panel instead informing the user that "Spawning is controlled by Cities Skylines, IPT or TLM". User can now directly open the Line Overview and change the desired vehicle.
-* New: Small help button sending the user to a new section for Spawning Explanation.
+* New - Button for accessing directly the Cities Skylines Transport Line Overview panel instead informing the user that "Spawning is controlled by Cities Skylines, IPT or TLM". User can now directly open the Line Overview and change the desired vehicle.
+* New - Small help button sending the user to a new section for Spawning Explanation.
 
 Mod Option Panel
-* Changed: Compatibility settings in the Mod Option Panel will be only displayed, if the related mod is installed and active (Vehicle Color Extender, IsBigVehicle).
+* Changed - Compatibility settings in the Mod Option Panel will be only displayed, if the related mod is installed and active (Vehicle Color Extender, IsBigVehicle).
 
 Experimental Mod Support
-* New: Mod support NoBigTruck created by MacSergey using the "IsLargeVehicle" flag. You need the mod NoBigTruck installed to make this work. If a vehicle is flagged as "Large Vehicle" the IsBigTruck mod should not send this vehicle to small buildings. Please contact MacSergey for any issues, AVO only sets the flag. Subscribe to the NoBigTruck mod [here](https://steamcommunity.com/sharedfiles/filedetails/?id=2069057130).
+* New - Mod support NoBigTruck created by MacSergey using the "IsLargeVehicle" flag. You need the mod NoBigTruck installed to make this work. If a vehicle is flagged as "Large Vehicle" the IsBigTruck mod should not send this vehicle to small buildings. Please contact MacSergey for any issues, AVO only sets the flag. Subscribe to the NoBigTruck mod [here](https://steamcommunity.com/sharedfiles/filedetails/?id=2069057130).
 
+Trailer Reference List
+* Updated list included
 
 ### History
 **CS-AdvancedVehicleOptions 1.9.2&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(Apr 11, 2020)**
