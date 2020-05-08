@@ -34,7 +34,7 @@ Read the FAQ section of this Wiki [here](https://github.com/CityGecko/CS-Advance
 **Changed:** Section "Remove Vehicles" now called "Actions For + Vehicle Type".<br />
 **Changed:** "Restore Default" is now "Default Values" for a vehicle type. Moved down to Remove Driving & Parked section.<br />
 **Changed:** Capacity description label will be adapted to what kind of vehicle it is, eg. Public transport will show Passenger while Industry shows Cargo and Postal Service reflects Mail.<br />
-**Changed:** AVO will no longer block setting changes, if Improved Public Transport or Transport Lines Manager are present. Instead it will color shared fields in red to warn the user, that this may result in compatibility issues.<br /><br />
+**Changed:** AVO will no longer block setting changes, if Improved Public Transport or Transport Lines Manager are present. Instead it will color shared fields in red to warn the user, that this may result in compatibility issues.<br />
 **Changed:** AVO will no longer allow to disable "Bus trailers" from the trailer itself. Reason for that is that the bus trailer is a re-assigned industrial vehicle. However, disabling the main vehicle will disable also the trailer.<br />
 **Changed:** Compatibility settings will be only displayed, if the related mod is installed and active (Vehicle Color Extender, IsBigVehicle).<br />
 **Changed:** Full support for Fishing.<br />
