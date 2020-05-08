@@ -65,7 +65,7 @@ Experimental Mod Support
 * New - Mod support NoBigTruck created by MacSergey using the "IsLargeVehicle" flag. You need the mod NoBigTruck installed to make this work. If a vehicle is flagged as "Large Vehicle" the IsBigTruck mod should not send this vehicle to small buildings. Please contact MacSergey for any issues, AVO only sets the flag. Subscribe to the NoBigTruck mod [here](https://steamcommunity.com/sharedfiles/filedetails/?id=2069057130).
 
 Trailer Reference List
-* Updated list included
+* References updated 
 
 ### History
 **CS-AdvancedVehicleOptions 1.9.2&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(Apr 11, 2020)**
