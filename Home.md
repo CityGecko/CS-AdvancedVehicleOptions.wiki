@@ -38,11 +38,11 @@ Read the FAQ section of this Wiki [here](https://github.com/CityGecko/CS-Advance
 **Changed:** AVO will no longer allow to disable "Bus trailers" from the trailer itself. Reason for that is that the bus trailer is a re-assigned industrial vehicle. However, disabling the main vehicle will disable also the trailer.<br />
 **Changed:** Compatibility settings will be only displayed, if the related mod is installed and active (Vehicle Color Extender, IsBigVehicle).<br />
 **Changed / Fix:** Full support for Fishing.<br />
+**Changed:** Button for accessing directly the Cities Skylines Transport Line Overview panel instead of informing that "Spawning is controlled by Cities Skylines, IPT or TLM". User can now directly open the Line Overview and change the desired vehicle.<br />
 
 **New:** Button for Reset full configuration / all customized settings.<br />
 **New:** Export now reports back, where the configuration file is located.<br />
-**New:** Button for accessing directly the Cities Skylines Transport Line Overview panel instead of informing that "Spawning is controlled by Cities Skylines, IPT or TLM". User can now directly open the Line Overview and change the desired vehicle.<br />
-**New:** Small help buttion sending the user to a new section for Spawning Explanation.<br />
+**New:** Small help button sending the user to a new section for Spawning Explanation.<br />
 **New:** Support for enhanced vehicle properties (eg. pumping rate, travel distance, criminal rate, fishing rate and more).<br />
 **New:** When pressing SHIFT on the location tag, AVO will directly zoom to the next available vehicle. If SHIFT is not pressed, it will only center to the next available vehicle.<br />
 **New:** Remove the currently located vehicle.<br />
