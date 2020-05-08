@@ -5,17 +5,20 @@ Before asking any questions in the comment section, it is highly recommended to 
 [Mod Compatibility Checker on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2034713132)
 
 ## 02 AVO Spawn Button shows "Spawning is managed by Cities:Skylines / IPT / TLM" and cannot be disabled
-Since Campus DLC the Cities:Skylines Transport Line manager has taken over control over the following vehicles: Blimps, Bus, Trolleybus, Tram, Monorail and Metro. Improved Public Transport as well as Transport Lines Manager use this ingame functionality to control the vehicle queue.
+Obsolete with 1.9.3
+~Since Campus DLC the Cities:Skylines Transport Line manager has taken over control over the following vehicles: Blimps, Bus, Trolleybus, Tram, Monorail and Metro. Improved Public Transport as well as Transport Lines Manager use this ingame functionality to control the vehicle queue.~
 
-No matter what the user selects in Advanced Vehicle Options, the game itself (or the mods) will spawn disabled vehicles. Due to this game behaviour, the Spawn Control for these vehicles was set to "always enabled", as it has no effect anyway on the game anymore.
+~No matter what the user selects in Advanced Vehicle Options, the game itself (or the mods) will spawn disabled vehicles. Due to this game behaviour, the Spawn Control for these vehicles was set to "always enabled", as it has no effect anyway on the game anymore.~
 
-Learn [here ](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/03-Tutorial-Transport-Lines) how to set up Transport Lines in the Cities:Skylines Transport Line manager.
+~Learn [here ](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/03-Tutorial-Transport-Lines) how to set up Transport Lines in the Cities:Skylines Transport Line manager.~
 
 ## 03 AVO value fields showing "IPT" or "TLM"
-Improved Public Transport (IPT) and Transport Lines Manager (TLM) have own options to specify Maximum Speed and Capacity. If these mods are active, AVO will give the priority for changing these settings to IPT or TLM. If you still want to change the settins in AVO, go to the [Mod Option Panel](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/01-Mod-Panel-Options) and deactive the "ITP Override" or "TLM Override" section. AVO will then allow you to change values. Please be aware of potential conflicts between the mods.
+Obsolete with 1.9.3
+~Improved Public Transport (IPT) and Transport Lines Manager (TLM) have own options to specify Maximum Speed and Capacity. If these mods are active, AVO will give the priority for changing these settings to IPT or TLM. If you still want to change the settins in AVO, go to the [Mod Option Panel](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/01-Mod-Panel-Options) and deactive the "ITP Override" or "TLM Override" section. AVO will then allow you to change values. Please be aware of potential conflicts between the mods.~
 
 ## 04 How to override settings blocked by IPT and TLM
-If user needs to override Improved Public Transport (IPT) and Transport Line Manager (TLM) settings for editing all values in Advanced Vehicle Options, go to the [Mod Option Panel](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/01-Mod-Panel-Options) and deactivate the related checkbox. Go back to the vehicle and start editing, but be aware of potential conflicts on the values.
+Obsolete with 1.9.3
+~If user needs to override Improved Public Transport (IPT) and Transport Line Manager (TLM) settings for editing all values in Advanced Vehicle Options, go to the [Mod Option Panel](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/01-Mod-Panel-Options) and deactivate the related checkbox. Go back to the vehicle and start editing, but be aware of potential conflicts on the values.~
 
 ## 05 Game spawns disabled vehicles 
 The game itself (via the Cities:Skylines Transport Line manager) and mods like Improved Public Transport, Transport Line Manager or Service Vehicle Selector can still spawn disabled vehicles. This is intended behavior. Use these settings to configure which vehicles you want to spawn instead.
