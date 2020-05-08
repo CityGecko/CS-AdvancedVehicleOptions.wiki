@@ -48,8 +48,7 @@ Read the FAQ section of this Wiki [here](https://github.com/CityGecko/CS-Advance
 **New:** Remove the currently located vehicle <br />
 **New:** Settings for warnings (triggered by Improved Public Transport and Transport Lines Manager) activate/deactive the red color coding in shared data fields.<br />
 **New:** Option for display speed units Miles per Hour or Kilometer per Hour<br />
-**New:** Experimental -- Mod support NoBigTruck created by MacSergey using the "IsLargeVehicle" flag. You need the mod  NoBigTruck installed to make this work. If a vehicle is flagged as "Large Vehicle" the IsBigTruck mod should not send this vehicle to small buildings. Please contact MacSergey for any issues, AVO only sets the flag.<br />
-Subscribe to the NoBigTruck mod [here](https://steamcommunity.com/sharedfiles/filedetails/?id=2069057130)<br />
+**New:** Experimental -- Mod support NoBigTruck created by MacSergey using the "IsLargeVehicle" flag. You need the mod  NoBigTruck installed to make this work. If a vehicle is flagged as "Large Vehicle" the IsBigTruck mod should not send this vehicle to small buildings. Please contact MacSergey for any issues, AVO only sets the flag. Subscribe to the NoBigTruck mod [here](https://steamcommunity.com/sharedfiles/filedetails/?id=2069057130)<br />
 
 **Removed:** Checkbox Options for Improved Public Transport and Transport Lines Manager have been removed.<br />
 
