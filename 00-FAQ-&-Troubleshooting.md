@@ -9,7 +9,7 @@ The game itself (via the Cities:Skylines Transport Line manager) and mods like I
 
 As of today, this affects the following vehicles: Blimps, Bus, Trolleybus, Tram, Monorail and Metro. For other vehicles AVO should work as expected.
 
-Read [here](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/02.05-Vehicle-Settings) more information on this issue.
+Read [here](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/02.06-Vehicle-Spawning) more information on this issue.
 
 Learn [here ](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/03-Tutorial-Transport-Lines) how to set up Transport Lines in the Cities:Skylines Transport Line manager.
 
