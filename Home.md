@@ -26,8 +26,12 @@ This mod can be safely removed without impact on the savegame. The AVO vehicle d
 ### FAQ and Troubleshooting
 Read the FAQ section of this Wiki [here](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/00-FAQ-&-Troubleshooting).
 ***
-
+https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/Home/_history
 ### History
+
+**CS-AdvancedVehicleOptions 1.9.4&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(May 10, 2020)**<br />
+* The Passenger Helicopter accepts again changes to the passenger capacity (was "read only" before)
+
 **CS-AdvancedVehicleOptions 1.9.3&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(May 10, 2020)**<br />
 
 Vehicle Configuration:
