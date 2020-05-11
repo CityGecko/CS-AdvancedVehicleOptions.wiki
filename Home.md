@@ -31,6 +31,7 @@ https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/Home/_history
 
 **CS-AdvancedVehicleOptions 1.9.4&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(May 10, 2020)**<br />
 * The Passenger Helicopter accepts again changes to the passenger capacity (was "read only" before)
+<br /><br />
 
 **CS-AdvancedVehicleOptions 1.9.3&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(May 10, 2020)**<br />
 
@@ -70,8 +71,8 @@ Experimental Mod Support
 
 Trailer Reference List
 * References updated 
+<br /><br />
 
-### History
 **CS-AdvancedVehicleOptions 1.9.2&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(Apr 11, 2020)**
 
 Change the Mod Option Panel
