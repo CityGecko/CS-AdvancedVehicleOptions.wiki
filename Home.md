@@ -1,4 +1,4 @@
-### Advanced Vehicle Options Introduction
+### Advanced Vehicle Options Introduction - Undergoing Updates for 1.9.7
 
 ![](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Artwork/mini%20avo%20p0.png)
 
