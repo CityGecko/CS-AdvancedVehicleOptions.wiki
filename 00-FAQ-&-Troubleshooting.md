@@ -1,4 +1,6 @@
-# SECTION UNDER UPDATE FOR 1.9.7 -- Good to know - Read before asking
+# SECTION UNDER UPDATE FOR 1.9.7
+
+#Good to know - Read before asking
 ## 01 Audit Cities:Skylines with the Mod Compatibility Checker
 Before asking any questions in the comment section, it is highly recommended to subscribe to the Mod Compatibility checker and review the created log. It will help you to eliminate incompatibilities between installed mods.
 
