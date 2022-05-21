@@ -89,6 +89,9 @@ A click to this button will open the web browser and directs the user to the Wik
 * **Open Cities:Skylines log folder (output_log.txt)**<br />
 A click to this button will open the Windows Explorer and opens the directory, where the "output_log.txt". is located. Open the "output_log.txt" to review log messages, which could include error messages from the game and every installed asset.
 
+* **Open Folder with Mod Configuration Files**<br />
+A click to this button will open the Windows Explorer and opens the directory, where the mod configuration and the vehicle data file is stored.
+
 ***
 
 ### [Go back to the Home page](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki)
