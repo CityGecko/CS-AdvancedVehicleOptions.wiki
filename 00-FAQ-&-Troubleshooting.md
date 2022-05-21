@@ -8,6 +8,7 @@ Before asking any questions in the comment section, it is highly recommended to 
 Sometimes it happens, that a savegame cannot be loaded and the Simulation Manager fails. Even if this is not an AVO problem, there is a possibility to recover a savegame. For this, it is highly recommended to always play with the [Loading Screen Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=2731207699).
 
 Activate the below options in the Loading Screen Mod option panel. This will reset any vehicles on the map and re-initalize the traffic simulation.
+
 ![](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Wiki/avo_lsm.png)
 
 
