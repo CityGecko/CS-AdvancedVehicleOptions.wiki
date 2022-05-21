@@ -1,5 +1,3 @@
-# SECTION UNDER UPDATE FOR 1.9.7
-
 #Good to know - Read before asking
 ## 01 Audit Cities:Skylines with the Mod Compatibility Checker
 Before asking any questions in the comment section, it is highly recommended to subscribe to the Mod Compatibility checker and review the created log. It will help you to eliminate incompatibilities between installed mods.
@@ -15,10 +13,13 @@ Read [here](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/02.06-Ve
 
 Learn [here ](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/03-Tutorial-Transport-Lines) how to set up Transport Lines in the Cities:Skylines Transport Line manager.
 
-## 03 Where can the Configuration File be found ?
+## 03 City Service Buildings only spawn Vanilla vehicles
+Colossal Order has added for all Service Buildings a vehicle selection dropdown box. This dropdown box has a starting value for the vanilla vehicle associated with this Service Building; this means, that the Police Station will spawn as default always the vanilla police cruiser. It is required to select the "Random" option instead of the "Police Car" or any other selected vehicle. Cities: Skylines will override any settings in AVO, if the Service Building is not set to "Random".
+
+## 04 Where can the Configuration File be found ?
 The location of the configuration file is cover in the section [Vehicle Configuration](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/02.06-Vehicle-Configuration).
 
-## 04 Conflicting mods
+## 05 Conflicting mods
 Certain mods may conflict settings or the intended behaviour of Advanced Vehicle Options. If you find a mod, which overrides the functionality of Advanced Vehicle Options, please post a comment oN Steam Workshop or here under issues. 
 
 Before posting, please make sure to...
@@ -28,20 +29,24 @@ Before posting, please make sure to...
 
 In the past, mods concerning traffic control have shown incompatibilities, like More Vehicles, Improved Public Transport, Transport Lines Manager (all mentioned are fixed). Therefore it is very likely, that such kind of mods may cause a conflict.
 
-## 05 Asset Category Issues: Vehicle shows in a wrong category
+## 06 Asset Category Issues: Vehicle shows in a wrong category
 The vehicle asset author must assign a "service" and a "subservice" property in the ItemClass-Structure of the asset's VehicleInfo-Object. If the author has assigned a wrong property (e.g. the idea is to have a "farming" vehicle and by mistake the "oil" property is assigned), the asset will not show in "Farming", but in "Oil".
 
-If the author has a two-part asset like a truck engine and a truck trailer, and does this mistake for the trailer, same issue happens; truck engine shows in "Farming", the trailer in "Oil". Unfortunately, this mod cannot fix such wrong asset category assignments. If you encounter such issue, this would be worth a comment towards the vehicle asset author.
+If the author has a two-part asset like a truck engine and a truck trailer, and does this mistake for the trailer, same issue happens; truck engine shows in "Farming", the trailer in "Oil". 
+
+AVO will try to read out the ItemClass of the truck engine and re-assign it to the truck trailer. This should solve the issue temporary, at least the vehicles will be shown in the correct categories.
 
 Read here for [here](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/02.01-Vehicle-Categories) for corrective actions.
 
-## 06 Savegame Compatibility
+## 07 Savegame Compatibility
 This mod can be safely removed without impact on the savegame. The AVO setting is kept inside the save file but will not cause any harm.
 
-## 07 User awareness on disabling vehicles
+## 08 User awareness on disabling vehicles
 Some of the Industry DLC vehicles do not have a dedicated service assignment (e.g. Farming or Mining). For the moment this affects the Delivery Truck, the Delivery Truck with Trailer, the Delivery Van and the Livestock Truck with Trailer.
 
 Do not deactivate these vehicles from spawning, as your own placed industries will never spawn any vehicle. The community needs to develop alternate vehicles with correct vehicle service, so that these vehicles can be replaced in future.
+
+There is a potential issue with Electric Vehicles. If all vanilla Electric Vehicles are deactivated and there is no alternate workshop object installed as Electric Vehicle, AVO will raise an Exception. It is recommended to have at least one vehicle of each type active.
 
 ***
 
