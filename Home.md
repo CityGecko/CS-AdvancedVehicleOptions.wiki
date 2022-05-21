@@ -1,4 +1,4 @@
-### Advanced Vehicle Options Introduction - Undergoing Updates for 1.9.7
+### Advanced Vehicle Options Introduction
 
 ![](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Artwork/mini%20avo%20p0%20airports.png)
 
@@ -13,7 +13,8 @@ Advanced Vehicle Options is a mod for Cities Skylines that allows the user to cu
 * Enable / Disable spawning for vehicles              
 * Replacing last carriage of trains with engine
 * Capacity 
-* Special Properties                                     
+* Special Properties     
+* Stand Size selection for Aircrafts                                
 
 Limitations to certain paramaters will apply, if there are mods installed, which take also control over these paramaters. In this case, AVO will disable the functionality and gives the priority to this mod.
 
