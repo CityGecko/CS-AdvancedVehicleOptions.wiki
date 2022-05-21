@@ -12,14 +12,27 @@ This sections controls settings, which do not have an impact to the gameplay. Th
 
 ![General Settings](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Wiki/avo_options_general_settings.png)
 
+* **Enable Autosaving for Vehicle Configuration Data**<br />
+If selected, the mod will immediately save changes into the configuration file. The savegame will carry the latest changes anytime, this function updates the configuration file. Users will not be required to use the "Export" button to create a configuration file.
+
+* **Enable warning for no available services at map loading**<br />
+If selected, the mod will no longer raise a warning, if the user have a category, where no vehicle is active. For example, if you deactive vehicle spawning for all police cars, the game will no longer spawn any police car. This will have a heavy impact on your city, therefore the game will warn the user, that no service vehicle will be active for this category. Default setting is "deactivated".
+
+* **Remember Engine/Trailer Synchronization setting**<br />
+If selected, the mod will remember, if the synchronization for train engine to train trailers should be remembered.
+
 * **Disable debug messages logging**<br />
 If selected, the mod mill not log any of its activity to the output_log.txt. This file is the Cities Skylines game log located under <steampath>\steamapps\common\Cities_Skylines\Cities_Data and can help to detect potential conflicts / problems. If everything is working fine, activate this setting. Default setting is "activated (do not log)".
 
-* **Hide the User interface**<br />
+* **Hide the In-Game toolbar button**<br />
 If selected, the mod will hide the toolbar menu button and release space to other mods, which may need the space in the toolbar. If you do not want to change any vehicle properties anymore, active this setting. Default setting is "deactivated".
 
-* **Disable warning for no available services at map loading**<br />
-If selected, the mod will no longer raise a warning, if the user have a category, where no vehicle is active. For example, if you deactive vehicle spawning for all police cars, the game will no longer spawn any police car. This will have a heavy impact on your city, therefore the game will warn the user, that no service vehicle will be active for this category. Default setting is "deactivated".
+* **In-Game Hotkey**<br />
+Define the hotkey, which will activate the user interface. Be sure, that the hotkey is not used by any ingame function or any mod.
+
+* **Set Language**<br />
+Defines the language the mod will use. It is recommended to keep the setting "Use Game language".
+
 
 ***
 
@@ -61,10 +74,6 @@ Setting is permanent and cannot be disabled by the user. Deactivate or uninstall
 **No Big Trucks: Classify Generic Industry vehicles as Large Vehicle**<br />
 If the mod [No Big Truck](https://steamcommunity.com/sharedfiles/filedetails/?id=2069057130) is active, Advanced Vehicle Options will allow to set the Large Vehicle flag to Industry Delivery vehicles. For more usage on this flag, please follow the link to No Big Trucks.
 
-**Vehicle Trailer compatibility references last updated**<br />
-Vehicle asset creators have issues with creating trailers for articulated bus types. Cities Skylines does not yet support an additonal trailer attached to a bus. Therefore the asset creators have a workaround and a trailer for industry vehicles is attached. Doing this, the trailer will show up in a wrong category. Advanced Vehicle Options carries a reference list, which is used to re-categorize this wrong trailer type and list it properly under the correct category. This re-categorization is currently done for specified bus and trolley bus as well as some industrial trailers, which accidently have been tagged wrong by the author.<br /><br />The additional box will show the date and the version of Advanced Vehicle Option, when this reference list was revised.<br /><br />
-<ins>Reporting wrong vehicles and trailers</ins><br />
-If a vehicle is not categorized properly, please use this [Issue Logger](https://github.com/CityGecko/CS-AdvancedVehicleOptions/issues/19) to report them.
 
 ***
 
