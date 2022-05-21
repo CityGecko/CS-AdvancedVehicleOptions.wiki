@@ -16,6 +16,12 @@ Learn [here ](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/03-Tut
 ## 03 City Service Buildings only spawn Vanilla vehicles
 Colossal Order has added for all Service Buildings a vehicle selection dropdown box. This dropdown box has a starting value for the vanilla vehicle associated with this Service Building; this means, that the Police Station will spawn as default always the vanilla police cruiser. It is required to select the "Random" option instead of the "Police Car" or any other selected vehicle. Cities: Skylines will override any settings in AVO, if the Service Building is not set to "Random".
 
+Solution: 
+1. Open the Service Building, locate the Dropdown
+![](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Artwork/avo_trouble_select_1_vanilla.png)
+2. Click to Drop Down, select "Random" (showing the dice symbol)
+![](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Artwork/avo_trouble_select_2_random.png)
+
 ## 04 Where can the Configuration File be found ?
 The location of the configuration file is cover in the section [Vehicle Configuration](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/02.06-Vehicle-Configuration).
 
