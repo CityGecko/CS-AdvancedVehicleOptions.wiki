@@ -18,9 +18,9 @@ Colossal Order has added for all Service Buildings a vehicle selection dropdown 
 
 Solution: 
 1. Open the Service Building, locate the Dropdown
-![](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Artwork/avo_trouble_select_1_vanilla.png)
+![](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Wiki/avo_trouble_select_1_vanilla.png)
 2. Click to Drop Down, select "Random" (showing the dice symbol)
-![](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Artwork/avo_trouble_select_2_random.png)
+![](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Wiki/avo_trouble_select_2_random.png)
 
 ## 04 Where can the Configuration File be found ?
 The location of the configuration file is cover in the section [Vehicle Configuration](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/02.06-Vehicle-Configuration).
