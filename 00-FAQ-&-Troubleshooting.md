@@ -52,7 +52,7 @@ AVO will try to read out the ItemClass of the truck engine and re-assign it to t
 
 Read here for [here](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/02.01-Vehicle-Categories) for corrective actions.
 
-## 08 Service Vehicle Selector shows wrong Stand Types
+## 08 Service Vehicle Selector (SVS2) shows wrong Stand Types
 This is an issue with SVS2 as the list of vehicles is not updated by SVS2 after AVO changes the Stand Type. SVS2 needs to be updated.
 
 ## 09 Savegame Compatibility
