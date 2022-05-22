@@ -14,7 +14,7 @@ Advanced Vehicle Options is a mod for Cities Skylines that allows the user to cu
 * Replacing last carriage of trains with engine
 * Capacity 
 * Special Properties     
-* Stand Size selection for Aircrafts                                
+* Stand Size selection for Passenger Planes
 
 Limitations to certain paramaters will apply, if there are mods installed, which take also control over these paramaters. In this case, AVO will disable the functionality and gives the priority to this mod.
 
