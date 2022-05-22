@@ -52,10 +52,13 @@ AVO will try to read out the ItemClass of the truck engine and re-assign it to t
 
 Read here for [here](https://github.com/CityGecko/CS-AdvancedVehicleOptions/wiki/02.01-Vehicle-Categories) for corrective actions.
 
-## 08 Savegame Compatibility
+## 08 Service Vehicle Selector shows wrong Stand Types
+This is an issue with SVS2 as the list of vehicles is not updated by SVS2 after AVO changes the Stand Type. SVS2 needs to be updated.
+
+## 09 Savegame Compatibility
 This mod can be safely removed without impact on the savegame. The AVO setting is kept inside the save file but will not cause any harm.
 
-## 09 User awareness on disabling vehicles
+## 10 User awareness on disabling vehicles
 Some of the Industry DLC vehicles do not have a dedicated service assignment (e.g. Farming or Mining). For the moment this affects the Delivery Truck, the Delivery Truck with Trailer, the Delivery Van and the Livestock Truck with Trailer.
 
 Do not deactivate these vehicles from spawning, as your own placed industries will never spawn any vehicle. The community needs to develop alternate vehicles with correct vehicle service, so that these vehicles can be replaced in future.
