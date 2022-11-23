@@ -2,10 +2,10 @@
 ## 01 Audit Cities:Skylines with the Mod Compatibility Checker
 Before asking any questions in the comment section, it is highly recommended to subscribe to the Mod Compatibility checker and review the created log. It will help you to eliminate incompatibilities between installed mods.
 
-[Mod Compatibility Checker on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2034713132)
+[Mod Compatibility Checker on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2881031511)
 
 ## 02 Savegame does not load anymore
-Sometimes it happens, that a savegame cannot be loaded and the Simulation Manager fails. Even if this is not an AVO problem, there is a possibility to recover a savegame. For this, it is highly recommended to always play with the [Loading Screen Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=2731207699).
+Sometimes it happens, that a savegame cannot be loaded and the Simulation Manager fails. Even if this is not an AVO problem, there is a possibility to recover a savegame. For this, it is highly recommended to always play with the [Loading Screen Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=2858591409).
 
 Activate the below options in the Loading Screen Mod option panel. This will reset any vehicles on the map and re-initalize the traffic simulation.
 
