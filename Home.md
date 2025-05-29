@@ -2,7 +2,7 @@
 
 ![](https://github.com/CityGecko/CS-AdvancedVehicleOptions/blob/master/AdvancedVehicleOptions/Artwork/mini%20avo%20p0%20airports.png)
 
-Advanced Vehicle Options is a mod for Cities Skylines that allows the user to customize various options for all vehicles used inside the game. The mod allows changes to build-in vehicles (standard assets) and workshop vehicles.
+Advanced Vehicle Options is a mod for Cities Skylines that allows the user to customize various options for all vehicles used inside the game. The mod allows changes to built-in vehicles (standard assets) and workshop vehicles.
 ***
 **Advanced Vehicle Options can control:**
 * Maximum Speed                                       
