@@ -65,8 +65,8 @@ Do not deactivate these vehicles from spawning, as your own placed industries wi
 
 The same applies to every vehicle type: keep at least one vehicle of each **vehicle class** active. Read the next section for what a vehicle class is and what AVO shows when you are about to disable the last one.
 
-## 11 "Last vehicle of its kind" - vehicle classes
-**Short version:** If AVO asks _"Disable this vehicle anyway?"_, you are about to disable the last vehicle the game can use for a certain purpose. Answer **No** unless you have a replacement asset, or you really want the game to stop using this kind of vehicle.
+## 11 "Warning: No vehicle of a vehicle class active" - vehicle classes
+**Short version:** If AVO shows _"Warning: No vehicle of a vehicle class active"_ and asks _"Disable this vehicle anyway?"_, you are about to disable the last vehicle the game can use for a certain purpose. Answer **No** unless you have a replacement asset, or you really want the game to stop using this kind of vehicle.
 
 ### What is a vehicle class?
 AVO sorts vehicles into categories for display (e.g. "Citizen", "Police"). The game itself does not pick vehicles by these categories but by its own **vehicle class**. A vehicle class is defined by three values of the asset:
@@ -77,7 +77,7 @@ AVO sorts vehicles into categories for display (e.g. "Citizen", "Police"). The g
 | Sub-Service | The more specific type | Low Residential Eco |
 | Level | A sub-type within the same service; the game uses it e.g. for cars vs. campers, or trucks of different sizes. It has nothing to do with building levels or upgrades. | Level 1 |
 
-AVO shows the class in brackets below the affected vehicles, e.g. `(Low Residential Eco - Level1)`.
+AVO shows the class in brackets in the list of affected vehicles, e.g. `1 - (Low Residential Eco - Level1)`.
 
 One AVO category can contain several vehicle classes, for example:
 * **Citizen**: normal cars (Low Residential - Level 1), electric cars (Low Residential Eco - Level 1), campers and camper trailers (Low Residential - Level 2)
@@ -92,8 +92,26 @@ When the game needs a vehicle of an empty class, it gets **none**. The vehicles 
 * Up to AVO 1.9.15 an empty electric car class could also lead to a **NullReferenceException** caused by tourists arriving by car (a missing check in the game). Since 1.9.16 AVO catches this case and writes the reason to the log.
 
 ### What AVO shows
-* **When you disable the last vehicle of a class:** a question _"Last vehicle of its kind"_ with the consequence, the affected vehicles and _"Disable this vehicle anyway?"_. **No** keeps the vehicle enabled, **Yes** disables it.
-* **When a game is loaded:** every class that has no enabled vehicle because of your AVO settings is written to the log (`output_log.txt`, line starting with `Advanced Vehicle Options: vehicle class ...`). If the option to validate services on load is active, the same text as in the question is shown in a message window.
+The message is the same when you disable a vehicle and when a game is loaded:
+
+```
+Warning: No vehicle of a vehicle class active
+
+No vehicle of this vehicle class is enabled anymore. Citizens and tourists who would use it
+will walk or take public transport instead. To keep this vehicle type in your city, enable
+at least one vehicle of this class or subscribe to replacement assets.
+
+Affected vehicles:
+
+1 - (Low Residential Eco - Level1)
+Electric Car Edison Model 5, Electric Car Edison Model K, Electric Car Edison Model W,
+Electric Car Edison Model Z, Personal Electric Transport Ride
+```
+
+For service vehicles the second paragraph explains that buildings cannot send out vehicles of this type. If several classes are affected, they are numbered 1, 2, 3, ...
+
+* **When you disable the last vehicle of a class:** the message ends with the question _"Disable this vehicle anyway?"_. **No** keeps the vehicle enabled, **Yes** disables it.
+* **When a game is loaded:** every class that has no enabled vehicle because of your AVO settings is written to the log (`output_log.txt`, line starting with `Advanced Vehicle Options: vehicle class ...`). If the option to validate services on load is active, the message is also shown in a window.
 
 ### What to do
 * Keep at least one vehicle of each class enabled, or
