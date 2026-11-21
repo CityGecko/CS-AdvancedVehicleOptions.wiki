@@ -63,7 +63,41 @@ Some of the Industry DLC vehicles do not have a dedicated service assignment (e.
 
 Do not deactivate these vehicles from spawning, as your own placed industries will never spawn any vehicle. The community needs to develop alternate vehicles with correct vehicle service, so that these vehicles can be replaced in future.
 
-There is a potential issue with Electric Vehicles. If all vanilla Electric Vehicles are deactivated and there is no alternate workshop object installed as Electric Vehicle, AVO will raise an Exception. It is recommended to have at least one vehicle of each type active.
+The same applies to every vehicle type: keep at least one vehicle of each **vehicle class** active. Read the next section for what a vehicle class is and what AVO shows when you are about to disable the last one.
+
+## 11 "Last vehicle of its kind" - vehicle classes
+**Short version:** If AVO asks _"Disable this vehicle anyway?"_, you are about to disable the last vehicle the game can use for a certain purpose. Answer **No** unless you have a replacement asset, or you really want the game to stop using this kind of vehicle.
+
+### What is a vehicle class?
+AVO sorts vehicles into categories for display (e.g. "Citizen", "Police"). The game itself does not pick vehicles by these categories but by its own **vehicle class**. A vehicle class is defined by three values of the asset:
+
+| Value | Meaning | Example (electric cars) |
+|---|---|---|
+| Service | Which part of the city the vehicle belongs to | Residential |
+| Sub-Service | The more specific type | Low Residential Eco |
+| Level | A sub-type within the same service; the game uses it e.g. for cars vs. campers, or trucks of different sizes. It has nothing to do with building levels or upgrades. | Level 1 |
+
+AVO shows the class in brackets below the affected vehicles, e.g. `(Low Residential Eco - Level1)`.
+
+One AVO category can contain several vehicle classes, for example:
+* **Citizen**: normal cars (Low Residential - Level 1), electric cars (Low Residential Eco - Level 1), campers and camper trailers (Low Residential - Level 2)
+* **Police**: police cars (Police Department Vehicle) and police helicopters (Police Helicopter)
+
+AVO already shows some classes as separate categories (e.g. prison vans in "Prison", hearses in "Deathcare"), but not all. That is why a category can still have enabled vehicles while one class inside it is completely empty.
+
+### What happens if a class is empty?
+When the game needs a vehicle of an empty class, it gets **none**. The vehicles of this class cannot be used by the game at all, and the simulation is affected:
+* **Citizen and tourist vehicles** (Residential): the citizens and tourists who would have used this vehicle walk or take public transport instead. Example: disabling all four "Electric Car Edison" assets **and** the "Personal Electric Transport Ride" empties the electric car class.
+* **Service vehicles**: buildings and services that need this vehicle cannot send it out - e.g. a police helicopter depot without police helicopters. Requests pile up and the service does not work as intended.
+* Up to AVO 1.9.15 an empty electric car class could also lead to a **NullReferenceException** caused by tourists arriving by car (a missing check in the game). Since 1.9.16 AVO catches this case and writes the reason to the log.
+
+### What AVO shows
+* **When you disable the last vehicle of a class:** a question _"Last vehicle of its kind"_ with the consequence, the affected vehicles and _"Disable this vehicle anyway?"_. **No** keeps the vehicle enabled, **Yes** disables it.
+* **When a game is loaded:** every class that has no enabled vehicle because of your AVO settings is written to the log (`output_log.txt`, line starting with `Advanced Vehicle Options: vehicle class ...`). If the option to validate services on load is active, the same text as in the question is shown in a message window.
+
+### What to do
+* Keep at least one vehicle of each class enabled, or
+* subscribe to replacement assets of the same class (for example alternative electric cars) and enable them, before disabling the vanilla vehicles.
 
 ***
 
