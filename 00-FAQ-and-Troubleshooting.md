@@ -79,7 +79,7 @@ AVO sorts vehicles into categories for display (e.g. "Citizen", "Police"). The g
 
 AVO shows the class in brackets in the list of affected vehicles, e.g. `1 - (Low Residential Eco - Level1)`.
 
-Some services additionally ask for a **vehicle type**: a fire station asks for a car of the fire department class, a fire helicopter depot for a helicopter of the same class. If a class holds vehicles of several types, AVO adds the type, e.g. `(Fire Department Vehicle - Car)` and `(Fire Department Vehicle - Helicopter)`. Disabling all fire trucks therefore triggers the warning even if the fire helicopter is still enabled.
+Some services additionally ask for a **vehicle type**: a fire station asks for a car of the fire department class, a fire helicopter depot for a helicopter of the same class. AVO checks class and type together, so disabling all fire trucks (`Fire Department Vehicle`) triggers the warning even if the fire helicopter (`Fire Helicopter`) is still enabled - and vice versa. If vehicles of different types share exactly the same class name, AVO adds the type to tell them apart, e.g. `- Car` or `- Helicopter`.
 
 Disabling all vehicles of a higher level is usually fine: the game then uses the vehicles of the next lower level of the same class. Example: if all camper vans (Low Residential - Level 2) are disabled, tourists who wanted a camper arrive with a normal car. AVO does not warn in this case.
 
